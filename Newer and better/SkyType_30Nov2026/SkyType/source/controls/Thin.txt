@@ -1,0 +1,2 @@
+# Thin K: cap-height top lands 1px low at 13ppem (FreeType v35/v40) -> lift to cap line
+K touch 6,7,9,10 yshift 1 @ 13

@@ -1,0 +1,10 @@
+# Regular %: hinting squashes the two small ring counters at 13-16 ppem -> open them
+# (y: works in GDI + DirectWrite/FreeType v40; x: GDI/v35 only)
+percent touch 54 yshift 0.25 @ 13-16
+percent touch 44 yshift -0.25 @ 13-16
+percent touch 49 xshift -0.25 @ 13-16
+percent touch 59 xshift 0.25 @ 13-16
+percent touch 74 yshift 0.25 @ 13-16
+percent touch 64 yshift -0.25 @ 13-16
+percent touch 69 xshift -0.25 @ 13-16
+percent touch 79 xshift 0.25 @ 13-16
