@@ -1,0 +1,147 @@
+SkyType VF - revision 5 (December 2026): spacing
+
+Revision 5 changes spacing only. Outlines, shapes and hinting are those of revision 4.
+
+  Cell width   every glyph 1280 -> 1230 units (0.625 em -> 0.600 em); still monospaced
+               (isFixedPitch set, one advance for all 653 glyphs, all weights).
+  Why 1230     SkyType's large x-height (0.513 em) made it read loose: 1.22 cells per x-height
+               against 1.10 (DejaVu Sans Mono) and 1.14 (Liberation Mono); the gap between two n
+               was 0.39 of the x-height against 0.33-0.34. 1230 gives 0.34. 1250, 1230 and 1210 were
+               compared by eye; 1210 crowds m and w at Bold. Bold w keeps a 17-unit gap.
+  Placement    every glyph moves left by 25 units, which keeps it exactly where it was in its cell.
+               On top of that, glyphs whose optical centre sat off compared with professional
+               monospaced practice (measured with an area-based model, checked against DejaVu Sans
+               Mono and Liberation Mono at Regular and Bold, and confirmed by eye) were re-centred,
+               the same amount at every weight (font units, + = right):
+                 t -22, f -16, g +28, four +20, S -13, Lslash +16, oe -11,
+                 bracketleft +50, bracketright -50 (brackets now sit as close to their contents
+                 as the parentheses already did). Accented and similar forms (tcaron, gbreve,
+                 Scaron, uni021B, uni0218 ...) move with their base. l, i, r, j, parentheses and
+                 braces were already well placed and were not moved. Cyrillic moves with the cell
+                 only.
+  Hinting      every glyph program, fpgm, prep, cvt and cvar is byte-for-byte the same as revision 4;
+               each outline is shifted rigidly in x (no point moves vertically). Rendered every glyph,
+               8-40 px, every weight, before and after with the shift compensated: grayscale renders
+               are identical (in 23 of 150,150 static and 214 of 150,150 variable renders there is a
+               faint 1/256-pixel shading difference from rounding the compensation; no row, height or
+               stroke changes). Black and white: every glyph keeps the same rows at every size; the
+               horizontal pixel pattern of diagonals and curves follows the new position in the cell.
+  Pixel cells  where software rounds the cell to whole pixels (terminals, Windows GDI), the cell is
+               one pixel narrower at 9, 12, 14, 17, 19, 22 and 24 px and the same at 10, 11, 13, 15,
+               16, 18, 20, 21 and 23 px. With exact positioning (browsers, macOS) every size tightens 4%.
+  Control files in control/ are unchanged and still reproduce the hinting (they are vertical only).
+  The OTF fonts were rebuilt from the new outlines and hinted again with otfautohint, as before.
+  The hinting sheets of revision 4 were drawn at the earlier spacing; the spacing sheets show
+  before and after.
+
+Revision 4 notes follow (hinting; unchanged in revision 5)
+
+Folders
+  variable/TTF   SkyTypeVF-Hinted.ttf, SkyTypeVF-Unhinted.ttf   (wght 100-700, default 400)
+  variable/OTF   SkyTypeVF-Hinted.otf, SkyTypeVF-Unhinted.otf   (CFF2)
+  static/TTF     hinted/ and unhinted/  Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold
+  static/OTF     hinted/ and unhinted/  same seven, CFF
+  control/       the ttfautohint control file (widths + every size-specific correction) used for
+                 the variable TTF and for each hinted static TTF
+
+Revision 4: curves, weight proportion, reused outlines, per-weight hinting, accented Latin
+  Natural (unstretched) heights and the lighter g are kept. Cyrillic is untouched: every Cyrillic
+  outline is identical to revision 3 (the static fonts' new per-weight programs apply to it, but no
+  Cyrillic-specific corrections were added).
+
+  Outline changes (all three masters, no points added or removed, advance widths unchanged)
+  - Curve smoothing: every non-Cyrillic glyph checked at 9 weights for joins that should be smooth,
+    missing extremes and wobbles. 75 joins in 38 glyphs were 0.2-7 degrees off smooth (in ASCII:
+    @ * R &; also sterling, yen, section, oe, kappa, lambda, gamma, chi and others). The shorter
+    handle was turned in line with the longer one, with one handle ratio for all masters so the
+    join stays smooth at in-between weights. No missing extremes were found. The S-curves of
+    germandbls, chi and infinity are designed and were left. perthousand's tiny rings were left.
+  - Weight proportion: each glyph's straight, round and diagonal strokes measured against its group
+    at Thin, Regular and Bold. At Thin, V X Y A diagonals were 13-20% lighter than the stems while
+    matching at Regular and Bold; < and > were 14% heavier. Only the Thin master was changed:
+      stroke / stem at Thin   V 0.87->0.96  X 0.81->0.95  Y 0.80->0.96  A 0.87->0.95  < > 1.14->1.00
+    Other differences found (asterisk lighter at Bold, braces and = slightly heavier at Bold,
+    dots larger at Thin) are consistent optical choices and were left as drawn.
+  - Reused outlines: 47 accented and look-alike glyphs now carry their base letter's exact outline
+    (the copies had drifted by 1-27 units): n-accents, C-accents, G-accents, g-accent counters,
+    s-accents, U-accents, A-accents, Y-accents, Adieresis, Odieresis, Jcircumflex, Lcaron (caron
+    moved with the stem), ygrave, R-accents, dotless j (now on the descender line like j) and
+    jcircumflex, Greek Alpha Beta Omicron Chi Upsilon. Glyphs whose accent is joined to the letter
+    (Aogonek, Ccedilla, Scedilla, Uogonek ...) were left, except Aogonek's legs, which got the Thin
+    diagonal fix by hand. Side bearings were recomputed for the glyphs that moved.
+
+  Hinting changes
+  - Static TTFs: each of the seven weights is now hinted on its own (its own stem widths and its
+    own size-specific corrections), instead of being cut from the variable font. Each correction
+    was fitted to that weight alone, which the shared variable program cannot do.
+  - Variable TTF: re-hinted on the new outlines; size-specific corrections extended from ASCII to
+    every non-Cyrillic glyph (accented Latin, Greek, symbols), fitted across 13 weights.
+  - Counts (in control/): variable TTF 1150 glyph-size corrections on 256 glyphs; each static
+    about 1650-1720 on 285-309 glyphs (200-220 of them on 28-30 ASCII glyphs).
+  - How they were made: for each glyph and size, the top and bottom edges were compared with their
+    natural row (design height x size, rounded). The shift is applied in 1/8-px steps to the whole
+    stroke or the whole accent. A correction was kept only if it reduced the error, kept stroke
+    counts, counters and equal strokes, and kept ink within 6% of the design. Afterwards every
+    glyph was rendered at 8-24 px in every weight and compared with revision 3 for accents
+    touching their letter and strokes merging: corrections that caused it were removed (this put
+    = back to two bars at 10 px), and accents that the native Bold and SemiBold hinting set onto
+    the letter at 8-13 px were lifted one pixel.
+
+  Measured, 8-40 px, all seven weights (grayscale edges off their natural row; lower is better)
+                                   revision 3   now, variable   now, statics
+    ASCII                              524           525             425
+    all non-Cyrillic                  4782          4110            3532
+    same, black and white             9051          6297            4570
+  Trade-off: equal curved strokes that render 0.3 px apart (mostly ( ) a d at 19 px and up) rose
+  from 713 to 828 renders in the statics, about 1% of renders.
+  Remaining: where an edge sits on a different row at different weights, the variable font keeps
+  one compromise (# % * ` ~ @ at some sizes); the statics do not have this limit. Vertical stems
+  render grey in modern grayscale renderers by design. Lcaron's caron sits close to the stem at
+  some sizes, as in revision 3.
+
+Revision 3: final ASCII pass (hinting only, no outline change)
+  All 94 printable ASCII glyphs were rendered at 13 weights x every size 9-40 px, grayscale and
+  black-and-white, alone and in sentences and code. Every top and bottom edge was compared with its
+  natural, unstretched row: the design height x size, rounded to the nearest pixel.
+  162 size-specific corrections on 26 glyphs were added (ttfautohint delta exceptions, listed in
+  ttfautohint-control-instructions.txt with the earlier ones):
+    " ' # $ % ( ) * + , / ; > @ Q [ \ ] ^ ` i j t { | }
+  How they were made: the shift for each glyph and size is the median error over the 13 weights,
+  in 1/8-px steps, applied to the whole stroke (or, for brackets, bars and slashes, the whole upper or
+  lower half; for i/j the whole dot) so strokes move rigidly rather than changing thickness.
+  A correction was kept only if it reduced the error across all weights, did not merge strokes or
+  counters, and did not push ink away from the design; 94 proposed corrections failed that and were
+  dropped, as were three that merged the = bars and the i/j dots at 10 px. Bracket pairs ( ) [ ] { }
+  and quote pairs were judged together so they stay on the same rows.
+  Not fully resolved: in the variable font one program serves every weight, so where an edge falls on
+  a different row at different weights (# % * ` ~ @ at some sizes) no single correction fits all
+  weights and it was left as the autohinter placed it. Vertical stems such as | and the bracket
+  stems render grey in modern grayscale renderers, which ignore horizontal hinting by design.
+  In black-and-white rendering, diagonal strokes in V W v w X x A can differ by one pixel.
+
+Revision 2: g
+  g, gcircumflex, gbreve, gdotaccent and gcommaaccent (uni0123) were heavier than their neighbours.
+  Top bar and descender tail thinned from the inside in every master (font units):
+                 top bar  before -> after     descender tail  before -> after
+    wght 100        112  -> 109                  119 -> 109
+    wght 400        157  -> 146                  160 -> 147
+    wght 700        193  -> 187                  201 -> 186
+  Outer edges, zone heights, advance width, stem and point structure unchanged. No other glyph is
+  heavier than its group; wide letters squeezed into the monospace cell (w, W, ae, oe, zhe, sha,
+  shcha, yu, lje, nje) are lighter by design and were not changed.
+
+TrueType hinting
+  - Variable TTF: ttfautohint 1.8.4, each master (100/400/700) hinted separately, default master's
+    programs used for the whole axis, per-master CVT differences stored in cvar.
+  - Static TTFs: ttfautohint 1.8.4 run on each weight's own outlines with that weight's widths.
+  - Options: -x 0 -X 6- -r 40 -G 40 -a nsn -f latn (natural, unstretched x-height and caps;
+    natural stem widths in grayscale; hinting off above 40 px).
+  - Per-master horizontal-stroke widths in the control file.
+  - Vertical-stem hints (custom) for black-and-white and Windows GDI ClearType only.
+  - Size-specific corrections: see Revision 4 above and control/.
+
+PostScript hinting (OTF)
+  - afdko otfautohint with design blue zones and per-weight stem widths. 13 glyphs in the CFF2
+    variable font could not be hinted by otfautohint (internal error on overlapping contours):
+    asterisk, W, eth, napostrophe, Ubreve, Uring, Wcircumflex, uni040E, uni0419, Wgrave, Wacute,
+    Wdieresis, fiveeighths. The static OTFs are fully hinted.
