@@ -1,0 +1,41 @@
+SkyType VF - re-hinted build (December 2026)
+
+Folders
+  variable/TTF   SkyTypeVF-Hinted.ttf, SkyTypeVF-Unhinted.ttf   (wght 100-700, default 400)
+  variable/OTF   SkyTypeVF-Hinted.otf, SkyTypeVF-Unhinted.otf   (CFF2)
+  static/TTF     hinted/ and unhinted/  Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold
+  static/OTF     hinted/ and unhinted/  same seven, CFF
+
+Outlines, metrics, glyph set and names are the original's. Static fonts carry per-style names
+(e.g. "SkyType Thin" / typographic family "SkyType"). Unhinted fonts have all TrueType
+instructions removed and gasp set to smoothing without grid-fitting.
+
+TrueType hinting (variable and static TTF)
+  Automated:
+  - ttfautohint 1.8.4 (same version as the original), each master (100/400/700) hinted separately,
+    default master's programs used for the whole axis, per-master CVT differences stored in cvar.
+  - Options: -x 0 -X 6- -r 40 -G 40 -a nsn -f latn
+      * no x-height enlargement: x-height and caps follow the design (original inflated both by up to 1.3 px)
+      * natural stem widths in grayscale, so stroke weight tracks the weight axis smoothly
+      * hinting off above 40 px (outline design untouched at large sizes)
+      * symbols and unencoded alternates get Latin alignment zones
+  - Horizontal-stroke widths per master supplied in the control file (104/110, 156/150, 210/190 units).
+  - Vertical-stem (x-direction) hints written by a custom script: stems found from the outlines,
+    outer stems rounded, inner stems interpolated, every main stem sharing one CVT value that varies
+    with weight. They run only in black-and-white and Windows GDI ClearType; grayscale and
+    subpixel-positioned renderers skip them.
+  Per-glyph hand adjustments (derived from measured renders, then checked visually):
+  - 38 delta exceptions on 19 glyph edges (e.g. Cyrillic ef, Thorn, digit four, Phi), listed in
+    ttfautohint-control-instructions.txt. They move a glyph's top or bottom points by 1/8-px steps at
+    specific sizes so the edge lands on the same pixel row as its neighbours. In the variable font they
+    apply at every weight.
+
+PostScript hinting (OTF)
+  - afdko otfautohint with blue zones from the design (-25/0, 1051/1075, 1483/1508, 1553/1577, -492/-467)
+    and per-weight stem widths. 13 glyphs in the CFF2 variable font could not be hinted by otfautohint
+    (internal error on overlapping contours) and are left unhinted there: asterisk, W, eth,
+    napostrophe, Ubreve, Uring, Wcircumflex, uni040E, uni0419, Wgrave, Wacute, Wdieresis, fiveeighths.
+    The static OTFs are fully hinted.
+
+Not changed: no outline was redrawn. Greek lowercase rounds sit on a blue zone whose reference is the
+overshoot (the Greek blue characters all have round bottoms), which is one reason hinting stops at 40 px.
