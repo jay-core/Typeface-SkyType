@@ -600,12 +600,12 @@
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
     <fontRevision value="1.2"/>
-    <checkSumAdjustment value="0xec5a6406"/>
+    <checkSumAdjustment value="0x871ee11c"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000001 00001011"/>
     <unitsPerEm value="2048"/>
     <created value="Wed Jun  2 07:00:00 1993"/>
-    <modified value="Sun Dec 20 06:50:49 2026"/>
+    <modified value="Sun Dec 20 08:38:21 2026"/>
     <xMin value="-1044"/>
     <yMin value="-847"/>
     <xMax value="1290"/>
@@ -11209,11 +11209,11 @@
 
     <TTGlyph name="greater" xMin="153" yMin="52" xMax="1137" yMax="1184">
       <contour>
-        <pt x="359" y="52" on="1"/>
+        <pt x="390" y="52" on="1"/>
         <pt x="153" y="52" on="1"/>
-        <pt x="931" y="618" on="1"/>
+        <pt x="900" y="618" on="1"/>
         <pt x="153" y="1184" on="1"/>
-        <pt x="359" y="1184" on="1"/>
+        <pt x="390" y="1184" on="1"/>
         <pt x="1137" y="618" on="1"/>
       </contour>
       <instructions/>
@@ -11221,11 +11221,11 @@
 
     <TTGlyph name="greater.oldstyle" xMin="153" yMin="52" xMax="1137" yMax="1184">
       <contour>
-        <pt x="359" y="52" on="1"/>
+        <pt x="390" y="52" on="1"/>
         <pt x="153" y="52" on="1"/>
-        <pt x="931" y="618" on="1"/>
+        <pt x="900" y="618" on="1"/>
         <pt x="153" y="1184" on="1"/>
-        <pt x="359" y="1184" on="1"/>
+        <pt x="390" y="1184" on="1"/>
         <pt x="1137" y="618" on="1"/>
       </contour>
       <instructions/>
@@ -11233,11 +11233,11 @@
 
     <TTGlyph name="greaterequal" xMin="133" yMin="120" xMax="1157" yMax="1315">
       <contour>
-        <pt x="348" y="362" on="1"/>
+        <pt x="380" y="362" on="1"/>
         <pt x="133" y="362" on="1"/>
-        <pt x="942" y="838" on="1"/>
+        <pt x="910" y="838" on="1"/>
         <pt x="133" y="1315" on="1"/>
-        <pt x="348" y="1315" on="1"/>
+        <pt x="380" y="1315" on="1"/>
         <pt x="1157" y="838" on="1"/>
       </contour>
       <contour>
@@ -11251,11 +11251,11 @@
 
     <TTGlyph name="greaterequal.oldstyle" xMin="133" yMin="120" xMax="1157" yMax="1315">
       <contour>
-        <pt x="348" y="362" on="1"/>
+        <pt x="380" y="362" on="1"/>
         <pt x="133" y="362" on="1"/>
-        <pt x="942" y="838" on="1"/>
+        <pt x="910" y="838" on="1"/>
         <pt x="133" y="1315" on="1"/>
-        <pt x="348" y="1315" on="1"/>
+        <pt x="380" y="1315" on="1"/>
         <pt x="1157" y="838" on="1"/>
       </contour>
       <contour>
@@ -12253,11 +12253,11 @@
     <TTGlyph name="less" xMin="153" yMin="52" xMax="1137" yMax="1184">
       <contour>
         <pt x="153" y="618" on="1"/>
-        <pt x="931" y="1184" on="1"/>
+        <pt x="900" y="1184" on="1"/>
         <pt x="1137" y="1184" on="1"/>
-        <pt x="359" y="618" on="1"/>
+        <pt x="390" y="618" on="1"/>
         <pt x="1137" y="52" on="1"/>
-        <pt x="931" y="52" on="1"/>
+        <pt x="900" y="52" on="1"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -12265,11 +12265,11 @@
     <TTGlyph name="less.oldstyle" xMin="153" yMin="52" xMax="1137" yMax="1184">
       <contour>
         <pt x="153" y="618" on="1"/>
-        <pt x="931" y="1184" on="1"/>
+        <pt x="900" y="1184" on="1"/>
         <pt x="1137" y="1184" on="1"/>
-        <pt x="359" y="618" on="1"/>
+        <pt x="390" y="618" on="1"/>
         <pt x="1137" y="52" on="1"/>
-        <pt x="931" y="52" on="1"/>
+        <pt x="900" y="52" on="1"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -12277,11 +12277,11 @@
     <TTGlyph name="lessequal" xMin="133" yMin="120" xMax="1157" yMax="1315">
       <contour>
         <pt x="133" y="838" on="1"/>
-        <pt x="942" y="1315" on="1"/>
+        <pt x="910" y="1315" on="1"/>
         <pt x="1157" y="1315" on="1"/>
-        <pt x="348" y="838" on="1"/>
+        <pt x="380" y="838" on="1"/>
         <pt x="1157" y="362" on="1"/>
-        <pt x="942" y="362" on="1"/>
+        <pt x="910" y="362" on="1"/>
       </contour>
       <contour>
         <pt x="1157" y="120" on="1"/>
@@ -12295,11 +12295,11 @@
     <TTGlyph name="lessequal.oldstyle" xMin="133" yMin="120" xMax="1157" yMax="1315">
       <contour>
         <pt x="133" y="838" on="1"/>
-        <pt x="942" y="1315" on="1"/>
+        <pt x="910" y="1315" on="1"/>
         <pt x="1157" y="1315" on="1"/>
-        <pt x="348" y="838" on="1"/>
+        <pt x="380" y="838" on="1"/>
         <pt x="1157" y="362" on="1"/>
-        <pt x="942" y="362" on="1"/>
+        <pt x="910" y="362" on="1"/>
       </contour>
       <contour>
         <pt x="1157" y="120" on="1"/>
@@ -101130,11 +101130,11 @@
     <glyphVariations glyph="greater">
       <tuple>
         <coord axis="wght" value="1.0"/>
-        <delta pt="0" x="210" y="0"/>
+        <delta pt="0" x="227" y="0"/>
         <delta pt="1" x="-61" y="0"/>
-        <delta pt="2" x="-210" y="0"/>
+        <delta pt="2" x="-227" y="0"/>
         <delta pt="3" x="-61" y="0"/>
-        <delta pt="4" x="210" y="0"/>
+        <delta pt="4" x="227" y="0"/>
         <delta pt="5" x="61" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101143,11 +101143,11 @@
       </tuple>
       <tuple>
         <coord axis="wght" value="-1.0"/>
-        <delta pt="0" x="-96" y="0"/>
+        <delta pt="0" x="-110" y="0"/>
         <delta pt="1" x="6" y="0"/>
-        <delta pt="2" x="96" y="0"/>
+        <delta pt="2" x="110" y="0"/>
         <delta pt="3" x="6" y="0"/>
-        <delta pt="4" x="-96" y="0"/>
+        <delta pt="4" x="-110" y="0"/>
         <delta pt="5" x="-6" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101156,11 +101156,11 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="81" y="0"/>
+        <delta pt="0" x="87" y="0"/>
         <delta pt="1" x="37" y="0"/>
-        <delta pt="2" x="233" y="0"/>
+        <delta pt="2" x="227" y="0"/>
         <delta pt="3" x="37" y="0"/>
-        <delta pt="4" x="81" y="0"/>
+        <delta pt="4" x="87" y="0"/>
         <delta pt="5" x="277" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="314" y="0"/>
@@ -101169,11 +101169,11 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-110" y="0"/>
+        <delta pt="0" x="-126" y="0"/>
         <delta pt="1" x="-53" y="0"/>
-        <delta pt="2" x="-340" y="0"/>
+        <delta pt="2" x="-324" y="0"/>
         <delta pt="3" x="-53" y="0"/>
-        <delta pt="4" x="-110" y="0"/>
+        <delta pt="4" x="-126" y="0"/>
         <delta pt="5" x="-397" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="-450" y="0"/>
@@ -101183,11 +101183,11 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="14" y="0"/>
+        <delta pt="0" x="24" y="0"/>
         <delta pt="1" x="-2" y="0"/>
-        <delta pt="2" x="-14" y="0"/>
+        <delta pt="2" x="-24" y="0"/>
         <delta pt="3" x="-2" y="0"/>
-        <delta pt="4" x="14" y="0"/>
+        <delta pt="4" x="24" y="0"/>
         <delta pt="5" x="2" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101211,11 +101211,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="29" y="0"/>
+        <delta pt="0" x="30" y="0"/>
         <delta pt="1" x="-16" y="0"/>
-        <delta pt="2" x="-29" y="0"/>
+        <delta pt="2" x="-30" y="0"/>
         <delta pt="3" x="-16" y="0"/>
-        <delta pt="4" x="29" y="0"/>
+        <delta pt="4" x="30" y="0"/>
         <delta pt="5" x="16" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101225,11 +101225,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-38" y="0"/>
+        <delta pt="0" x="-59" y="0"/>
         <delta pt="1" x="21" y="0"/>
-        <delta pt="2" x="38" y="0"/>
+        <delta pt="2" x="59" y="0"/>
         <delta pt="3" x="21" y="0"/>
-        <delta pt="4" x="-38" y="0"/>
+        <delta pt="4" x="-59" y="0"/>
         <delta pt="5" x="-21" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101240,11 +101240,11 @@
     <glyphVariations glyph="greater.oldstyle">
       <tuple>
         <coord axis="wght" value="1.0"/>
-        <delta pt="0" x="210" y="0"/>
+        <delta pt="0" x="227" y="0"/>
         <delta pt="1" x="-61" y="0"/>
-        <delta pt="2" x="-210" y="0"/>
+        <delta pt="2" x="-227" y="0"/>
         <delta pt="3" x="-61" y="0"/>
-        <delta pt="4" x="210" y="0"/>
+        <delta pt="4" x="227" y="0"/>
         <delta pt="5" x="61" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101253,11 +101253,11 @@
       </tuple>
       <tuple>
         <coord axis="wght" value="-1.0"/>
-        <delta pt="0" x="-96" y="0"/>
+        <delta pt="0" x="-110" y="0"/>
         <delta pt="1" x="6" y="0"/>
-        <delta pt="2" x="96" y="0"/>
+        <delta pt="2" x="110" y="0"/>
         <delta pt="3" x="6" y="0"/>
-        <delta pt="4" x="-96" y="0"/>
+        <delta pt="4" x="-110" y="0"/>
         <delta pt="5" x="-6" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101266,11 +101266,11 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="81" y="0"/>
+        <delta pt="0" x="87" y="0"/>
         <delta pt="1" x="37" y="0"/>
-        <delta pt="2" x="233" y="0"/>
+        <delta pt="2" x="227" y="0"/>
         <delta pt="3" x="37" y="0"/>
-        <delta pt="4" x="81" y="0"/>
+        <delta pt="4" x="87" y="0"/>
         <delta pt="5" x="277" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="314" y="0"/>
@@ -101279,11 +101279,11 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-110" y="0"/>
+        <delta pt="0" x="-126" y="0"/>
         <delta pt="1" x="-53" y="0"/>
-        <delta pt="2" x="-340" y="0"/>
+        <delta pt="2" x="-324" y="0"/>
         <delta pt="3" x="-53" y="0"/>
-        <delta pt="4" x="-110" y="0"/>
+        <delta pt="4" x="-126" y="0"/>
         <delta pt="5" x="-397" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="-450" y="0"/>
@@ -101293,11 +101293,11 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="14" y="0"/>
+        <delta pt="0" x="24" y="0"/>
         <delta pt="1" x="-2" y="0"/>
-        <delta pt="2" x="-14" y="0"/>
+        <delta pt="2" x="-24" y="0"/>
         <delta pt="3" x="-2" y="0"/>
-        <delta pt="4" x="14" y="0"/>
+        <delta pt="4" x="24" y="0"/>
         <delta pt="5" x="2" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101321,11 +101321,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="29" y="0"/>
+        <delta pt="0" x="30" y="0"/>
         <delta pt="1" x="-16" y="0"/>
-        <delta pt="2" x="-29" y="0"/>
+        <delta pt="2" x="-30" y="0"/>
         <delta pt="3" x="-16" y="0"/>
-        <delta pt="4" x="29" y="0"/>
+        <delta pt="4" x="30" y="0"/>
         <delta pt="5" x="16" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101335,11 +101335,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-38" y="0"/>
+        <delta pt="0" x="-59" y="0"/>
         <delta pt="1" x="21" y="0"/>
-        <delta pt="2" x="38" y="0"/>
+        <delta pt="2" x="59" y="0"/>
         <delta pt="3" x="21" y="0"/>
-        <delta pt="4" x="-38" y="0"/>
+        <delta pt="4" x="-59" y="0"/>
         <delta pt="5" x="-21" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101350,11 +101350,11 @@
     <glyphVariations glyph="greaterequal">
       <tuple>
         <coord axis="wght" value="1.0"/>
-        <delta pt="0" x="219" y="-64"/>
+        <delta pt="0" x="237" y="-64"/>
         <delta pt="1" x="-53" y="-64"/>
-        <delta pt="2" x="-219" y="16"/>
+        <delta pt="2" x="-237" y="16"/>
         <delta pt="3" x="-53" y="95"/>
-        <delta pt="4" x="219" y="95"/>
+        <delta pt="4" x="237" y="95"/>
         <delta pt="5" x="53" y="16"/>
         <delta pt="6" x="53" y="-98"/>
         <delta pt="7" x="-53" y="-98"/>
@@ -101367,11 +101367,11 @@
       </tuple>
       <tuple>
         <coord axis="wght" value="-1.0"/>
-        <delta pt="0" x="-100" y="0"/>
+        <delta pt="0" x="-114" y="0"/>
         <delta pt="1" x="7" y="0"/>
-        <delta pt="2" x="100" y="0"/>
+        <delta pt="2" x="114" y="0"/>
         <delta pt="3" x="7" y="0"/>
-        <delta pt="4" x="-100" y="0"/>
+        <delta pt="4" x="-114" y="0"/>
         <delta pt="5" x="-7" y="0"/>
         <delta pt="6" x="-7" y="0"/>
         <delta pt="7" x="7" y="0"/>
@@ -101384,11 +101384,11 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="78" y="0"/>
+        <delta pt="0" x="84" y="0"/>
         <delta pt="1" x="33" y="0"/>
-        <delta pt="2" x="236" y="0"/>
+        <delta pt="2" x="230" y="0"/>
         <delta pt="3" x="33" y="0"/>
-        <delta pt="4" x="78" y="0"/>
+        <delta pt="4" x="84" y="0"/>
         <delta pt="5" x="281" y="0"/>
         <delta pt="6" x="281" y="0"/>
         <delta pt="7" x="33" y="0"/>
@@ -101401,11 +101401,11 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-106" y="19"/>
+        <delta pt="0" x="-122" y="19"/>
         <delta pt="1" x="-46" y="19"/>
-        <delta pt="2" x="-344" y="-58"/>
+        <delta pt="2" x="-328" y="-58"/>
         <delta pt="3" x="-46" y="-137"/>
-        <delta pt="4" x="-106" y="-137"/>
+        <delta pt="4" x="-122" y="-137"/>
         <delta pt="5" x="-404" y="-58"/>
         <delta pt="6" x="-404" y="72"/>
         <delta pt="7" x="-46" y="72"/>
@@ -101419,11 +101419,11 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="15" y="-20"/>
+        <delta pt="0" x="24" y="-20"/>
         <delta pt="1" x="-3" y="-20"/>
-        <delta pt="2" x="-15" y="-32"/>
+        <delta pt="2" x="-24" y="-32"/>
         <delta pt="3" x="-3" y="-43"/>
-        <delta pt="4" x="15" y="-43"/>
+        <delta pt="4" x="24" y="-43"/>
         <delta pt="5" x="3" y="-32"/>
         <delta pt="6" x="3" y="17"/>
         <delta pt="7" x="-3" y="17"/>
@@ -101437,11 +101437,11 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="-6" y="0"/>
+        <delta pt="0" x="-7" y="0"/>
         <delta pt="1" x="0" y="0"/>
-        <delta pt="2" x="6" y="0"/>
+        <delta pt="2" x="7" y="0"/>
         <delta pt="3" x="0" y="0"/>
-        <delta pt="4" x="-6" y="0"/>
+        <delta pt="4" x="-7" y="0"/>
         <delta pt="5" x="0" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101455,11 +101455,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="31" y="-2"/>
+        <delta pt="0" x="32" y="-2"/>
         <delta pt="1" x="-13" y="-2"/>
-        <delta pt="2" x="-31" y="5"/>
+        <delta pt="2" x="-32" y="5"/>
         <delta pt="3" x="-13" y="12"/>
-        <delta pt="4" x="31" y="12"/>
+        <delta pt="4" x="32" y="12"/>
         <delta pt="5" x="13" y="5"/>
         <delta pt="6" x="13" y="-7"/>
         <delta pt="7" x="-13" y="-7"/>
@@ -101473,11 +101473,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-40" y="-1"/>
+        <delta pt="0" x="-63" y="-1"/>
         <delta pt="1" x="19" y="-1"/>
-        <delta pt="2" x="40" y="5"/>
+        <delta pt="2" x="63" y="5"/>
         <delta pt="3" x="19" y="12"/>
-        <delta pt="4" x="-40" y="12"/>
+        <delta pt="4" x="-63" y="12"/>
         <delta pt="5" x="-19" y="5"/>
         <delta pt="6" x="-19" y="-7"/>
         <delta pt="7" x="19" y="-7"/>
@@ -101492,11 +101492,11 @@
     <glyphVariations glyph="greaterequal.oldstyle">
       <tuple>
         <coord axis="wght" value="1.0"/>
-        <delta pt="0" x="219" y="-64"/>
+        <delta pt="0" x="237" y="-64"/>
         <delta pt="1" x="-53" y="-64"/>
-        <delta pt="2" x="-219" y="16"/>
+        <delta pt="2" x="-237" y="16"/>
         <delta pt="3" x="-53" y="95"/>
-        <delta pt="4" x="219" y="95"/>
+        <delta pt="4" x="237" y="95"/>
         <delta pt="5" x="53" y="16"/>
         <delta pt="6" x="53" y="-98"/>
         <delta pt="7" x="-53" y="-98"/>
@@ -101509,11 +101509,11 @@
       </tuple>
       <tuple>
         <coord axis="wght" value="-1.0"/>
-        <delta pt="0" x="-100" y="0"/>
+        <delta pt="0" x="-114" y="0"/>
         <delta pt="1" x="7" y="0"/>
-        <delta pt="2" x="100" y="0"/>
+        <delta pt="2" x="114" y="0"/>
         <delta pt="3" x="7" y="0"/>
-        <delta pt="4" x="-100" y="0"/>
+        <delta pt="4" x="-114" y="0"/>
         <delta pt="5" x="-7" y="0"/>
         <delta pt="6" x="-7" y="0"/>
         <delta pt="7" x="7" y="0"/>
@@ -101526,11 +101526,11 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="78" y="0"/>
+        <delta pt="0" x="84" y="0"/>
         <delta pt="1" x="33" y="0"/>
-        <delta pt="2" x="236" y="0"/>
+        <delta pt="2" x="230" y="0"/>
         <delta pt="3" x="33" y="0"/>
-        <delta pt="4" x="78" y="0"/>
+        <delta pt="4" x="84" y="0"/>
         <delta pt="5" x="281" y="0"/>
         <delta pt="6" x="281" y="0"/>
         <delta pt="7" x="33" y="0"/>
@@ -101543,11 +101543,11 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-106" y="19"/>
+        <delta pt="0" x="-122" y="19"/>
         <delta pt="1" x="-46" y="19"/>
-        <delta pt="2" x="-344" y="-58"/>
+        <delta pt="2" x="-328" y="-58"/>
         <delta pt="3" x="-46" y="-137"/>
-        <delta pt="4" x="-106" y="-137"/>
+        <delta pt="4" x="-122" y="-137"/>
         <delta pt="5" x="-404" y="-58"/>
         <delta pt="6" x="-404" y="72"/>
         <delta pt="7" x="-46" y="72"/>
@@ -101561,11 +101561,11 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="15" y="-20"/>
+        <delta pt="0" x="24" y="-20"/>
         <delta pt="1" x="-3" y="-20"/>
-        <delta pt="2" x="-15" y="-32"/>
+        <delta pt="2" x="-24" y="-32"/>
         <delta pt="3" x="-3" y="-43"/>
-        <delta pt="4" x="15" y="-43"/>
+        <delta pt="4" x="24" y="-43"/>
         <delta pt="5" x="3" y="-32"/>
         <delta pt="6" x="3" y="17"/>
         <delta pt="7" x="-3" y="17"/>
@@ -101579,11 +101579,11 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="-6" y="0"/>
+        <delta pt="0" x="-7" y="0"/>
         <delta pt="1" x="0" y="0"/>
-        <delta pt="2" x="6" y="0"/>
+        <delta pt="2" x="7" y="0"/>
         <delta pt="3" x="0" y="0"/>
-        <delta pt="4" x="-6" y="0"/>
+        <delta pt="4" x="-7" y="0"/>
         <delta pt="5" x="0" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
@@ -101597,11 +101597,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="31" y="-2"/>
+        <delta pt="0" x="32" y="-2"/>
         <delta pt="1" x="-13" y="-2"/>
-        <delta pt="2" x="-31" y="5"/>
+        <delta pt="2" x="-32" y="5"/>
         <delta pt="3" x="-13" y="12"/>
-        <delta pt="4" x="31" y="12"/>
+        <delta pt="4" x="32" y="12"/>
         <delta pt="5" x="13" y="5"/>
         <delta pt="6" x="13" y="-7"/>
         <delta pt="7" x="-13" y="-7"/>
@@ -101615,11 +101615,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-40" y="-1"/>
+        <delta pt="0" x="-63" y="-1"/>
         <delta pt="1" x="19" y="-1"/>
-        <delta pt="2" x="40" y="5"/>
+        <delta pt="2" x="63" y="5"/>
         <delta pt="3" x="19" y="12"/>
-        <delta pt="4" x="-40" y="12"/>
+        <delta pt="4" x="-63" y="12"/>
         <delta pt="5" x="-19" y="5"/>
         <delta pt="6" x="-19" y="-7"/>
         <delta pt="7" x="19" y="-7"/>
@@ -109515,11 +109515,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="-61" y="0"/>
-        <delta pt="1" x="-210" y="0"/>
+        <delta pt="1" x="-227" y="0"/>
         <delta pt="2" x="61" y="0"/>
-        <delta pt="3" x="210" y="0"/>
+        <delta pt="3" x="227" y="0"/>
         <delta pt="4" x="61" y="0"/>
-        <delta pt="5" x="-210" y="0"/>
+        <delta pt="5" x="-227" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109528,11 +109528,11 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="6" y="0"/>
-        <delta pt="1" x="96" y="0"/>
+        <delta pt="1" x="110" y="0"/>
         <delta pt="2" x="-6" y="0"/>
-        <delta pt="3" x="-96" y="0"/>
+        <delta pt="3" x="-110" y="0"/>
         <delta pt="4" x="-6" y="0"/>
-        <delta pt="5" x="96" y="0"/>
+        <delta pt="5" x="110" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109541,11 +109541,11 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="37" y="0"/>
-        <delta pt="1" x="233" y="0"/>
+        <delta pt="1" x="227" y="0"/>
         <delta pt="2" x="277" y="0"/>
-        <delta pt="3" x="81" y="0"/>
+        <delta pt="3" x="87" y="0"/>
         <delta pt="4" x="277" y="0"/>
-        <delta pt="5" x="233" y="0"/>
+        <delta pt="5" x="227" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="314" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109554,11 +109554,11 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="-53" y="0"/>
-        <delta pt="1" x="-340" y="0"/>
+        <delta pt="1" x="-324" y="0"/>
         <delta pt="2" x="-397" y="0"/>
-        <delta pt="3" x="-110" y="0"/>
+        <delta pt="3" x="-126" y="0"/>
         <delta pt="4" x="-397" y="0"/>
-        <delta pt="5" x="-340" y="0"/>
+        <delta pt="5" x="-324" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="-450" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109568,11 +109568,11 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="-2" y="0"/>
-        <delta pt="1" x="-14" y="0"/>
+        <delta pt="1" x="-24" y="0"/>
         <delta pt="2" x="2" y="0"/>
-        <delta pt="3" x="14" y="0"/>
+        <delta pt="3" x="24" y="0"/>
         <delta pt="4" x="2" y="0"/>
-        <delta pt="5" x="-14" y="0"/>
+        <delta pt="5" x="-24" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109596,11 +109596,11 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="-16" y="0"/>
-        <delta pt="1" x="-29" y="0"/>
+        <delta pt="1" x="-30" y="0"/>
         <delta pt="2" x="16" y="0"/>
-        <delta pt="3" x="29" y="0"/>
+        <delta pt="3" x="30" y="0"/>
         <delta pt="4" x="16" y="0"/>
-        <delta pt="5" x="-29" y="0"/>
+        <delta pt="5" x="-30" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109610,11 +109610,11 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="21" y="0"/>
-        <delta pt="1" x="38" y="0"/>
+        <delta pt="1" x="59" y="0"/>
         <delta pt="2" x="-21" y="0"/>
-        <delta pt="3" x="-38" y="0"/>
+        <delta pt="3" x="-59" y="0"/>
         <delta pt="4" x="-21" y="0"/>
-        <delta pt="5" x="38" y="0"/>
+        <delta pt="5" x="59" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109625,11 +109625,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="-61" y="0"/>
-        <delta pt="1" x="-210" y="0"/>
+        <delta pt="1" x="-227" y="0"/>
         <delta pt="2" x="61" y="0"/>
-        <delta pt="3" x="210" y="0"/>
+        <delta pt="3" x="227" y="0"/>
         <delta pt="4" x="61" y="0"/>
-        <delta pt="5" x="-210" y="0"/>
+        <delta pt="5" x="-227" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109638,11 +109638,11 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="6" y="0"/>
-        <delta pt="1" x="96" y="0"/>
+        <delta pt="1" x="110" y="0"/>
         <delta pt="2" x="-6" y="0"/>
-        <delta pt="3" x="-96" y="0"/>
+        <delta pt="3" x="-110" y="0"/>
         <delta pt="4" x="-6" y="0"/>
-        <delta pt="5" x="96" y="0"/>
+        <delta pt="5" x="110" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109651,11 +109651,11 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="37" y="0"/>
-        <delta pt="1" x="233" y="0"/>
+        <delta pt="1" x="227" y="0"/>
         <delta pt="2" x="277" y="0"/>
-        <delta pt="3" x="81" y="0"/>
+        <delta pt="3" x="87" y="0"/>
         <delta pt="4" x="277" y="0"/>
-        <delta pt="5" x="233" y="0"/>
+        <delta pt="5" x="227" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="314" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109664,11 +109664,11 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="-53" y="0"/>
-        <delta pt="1" x="-340" y="0"/>
+        <delta pt="1" x="-324" y="0"/>
         <delta pt="2" x="-397" y="0"/>
-        <delta pt="3" x="-110" y="0"/>
+        <delta pt="3" x="-126" y="0"/>
         <delta pt="4" x="-397" y="0"/>
-        <delta pt="5" x="-340" y="0"/>
+        <delta pt="5" x="-324" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="-450" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109678,11 +109678,11 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="-2" y="0"/>
-        <delta pt="1" x="-14" y="0"/>
+        <delta pt="1" x="-24" y="0"/>
         <delta pt="2" x="2" y="0"/>
-        <delta pt="3" x="14" y="0"/>
+        <delta pt="3" x="24" y="0"/>
         <delta pt="4" x="2" y="0"/>
-        <delta pt="5" x="-14" y="0"/>
+        <delta pt="5" x="-24" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109706,11 +109706,11 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="-16" y="0"/>
-        <delta pt="1" x="-29" y="0"/>
+        <delta pt="1" x="-30" y="0"/>
         <delta pt="2" x="16" y="0"/>
-        <delta pt="3" x="29" y="0"/>
+        <delta pt="3" x="30" y="0"/>
         <delta pt="4" x="16" y="0"/>
-        <delta pt="5" x="-29" y="0"/>
+        <delta pt="5" x="-30" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109720,11 +109720,11 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="21" y="0"/>
-        <delta pt="1" x="38" y="0"/>
+        <delta pt="1" x="59" y="0"/>
         <delta pt="2" x="-21" y="0"/>
-        <delta pt="3" x="-38" y="0"/>
+        <delta pt="3" x="-59" y="0"/>
         <delta pt="4" x="-21" y="0"/>
-        <delta pt="5" x="38" y="0"/>
+        <delta pt="5" x="59" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="0"/>
@@ -109735,11 +109735,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="-53" y="16"/>
-        <delta pt="1" x="-219" y="95"/>
+        <delta pt="1" x="-237" y="95"/>
         <delta pt="2" x="53" y="95"/>
-        <delta pt="3" x="219" y="16"/>
+        <delta pt="3" x="237" y="16"/>
         <delta pt="4" x="53" y="-64"/>
-        <delta pt="5" x="-219" y="-64"/>
+        <delta pt="5" x="-237" y="-64"/>
         <delta pt="6" x="53" y="-98"/>
         <delta pt="7" x="-53" y="-98"/>
         <delta pt="8" x="-53" y="100"/>
@@ -109752,11 +109752,11 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="7" y="0"/>
-        <delta pt="1" x="100" y="0"/>
+        <delta pt="1" x="114" y="0"/>
         <delta pt="2" x="-7" y="0"/>
-        <delta pt="3" x="-100" y="0"/>
+        <delta pt="3" x="-114" y="0"/>
         <delta pt="4" x="-7" y="0"/>
-        <delta pt="5" x="100" y="0"/>
+        <delta pt="5" x="114" y="0"/>
         <delta pt="6" x="-7" y="0"/>
         <delta pt="7" x="7" y="0"/>
         <delta pt="8" x="7" y="-63"/>
@@ -109769,11 +109769,11 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="33" y="0"/>
-        <delta pt="1" x="236" y="0"/>
+        <delta pt="1" x="230" y="0"/>
         <delta pt="2" x="281" y="0"/>
-        <delta pt="3" x="78" y="0"/>
+        <delta pt="3" x="84" y="0"/>
         <delta pt="4" x="281" y="0"/>
-        <delta pt="5" x="236" y="0"/>
+        <delta pt="5" x="230" y="0"/>
         <delta pt="6" x="281" y="0"/>
         <delta pt="7" x="33" y="0"/>
         <delta pt="8" x="33" y="5"/>
@@ -109786,11 +109786,11 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="-46" y="-58"/>
-        <delta pt="1" x="-344" y="-137"/>
+        <delta pt="1" x="-328" y="-137"/>
         <delta pt="2" x="-404" y="-137"/>
-        <delta pt="3" x="-106" y="-58"/>
+        <delta pt="3" x="-122" y="-58"/>
         <delta pt="4" x="-404" y="19"/>
-        <delta pt="5" x="-344" y="19"/>
+        <delta pt="5" x="-328" y="19"/>
         <delta pt="6" x="-404" y="72"/>
         <delta pt="7" x="-46" y="72"/>
         <delta pt="8" x="-46" y="56"/>
@@ -109804,11 +109804,11 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="-3" y="-32"/>
-        <delta pt="1" x="-15" y="-43"/>
+        <delta pt="1" x="-24" y="-43"/>
         <delta pt="2" x="3" y="-43"/>
-        <delta pt="3" x="15" y="-32"/>
+        <delta pt="3" x="24" y="-32"/>
         <delta pt="4" x="3" y="-20"/>
-        <delta pt="5" x="-15" y="-20"/>
+        <delta pt="5" x="-24" y="-20"/>
         <delta pt="6" x="3" y="17"/>
         <delta pt="7" x="-3" y="17"/>
         <delta pt="8" x="-3" y="15"/>
@@ -109822,11 +109822,11 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="6" y="0"/>
+        <delta pt="1" x="7" y="0"/>
         <delta pt="2" x="0" y="0"/>
-        <delta pt="3" x="-6" y="0"/>
+        <delta pt="3" x="-7" y="0"/>
         <delta pt="4" x="0" y="0"/>
-        <delta pt="5" x="6" y="0"/>
+        <delta pt="5" x="7" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="4"/>
@@ -109840,11 +109840,11 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="-13" y="5"/>
-        <delta pt="1" x="-31" y="12"/>
+        <delta pt="1" x="-32" y="12"/>
         <delta pt="2" x="13" y="12"/>
-        <delta pt="3" x="31" y="5"/>
+        <delta pt="3" x="32" y="5"/>
         <delta pt="4" x="13" y="-2"/>
-        <delta pt="5" x="-31" y="-2"/>
+        <delta pt="5" x="-32" y="-2"/>
         <delta pt="6" x="13" y="-7"/>
         <delta pt="7" x="-13" y="-7"/>
         <delta pt="8" x="-13" y="-10"/>
@@ -109858,11 +109858,11 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="19" y="5"/>
-        <delta pt="1" x="40" y="12"/>
+        <delta pt="1" x="63" y="12"/>
         <delta pt="2" x="-19" y="12"/>
-        <delta pt="3" x="-40" y="5"/>
+        <delta pt="3" x="-63" y="5"/>
         <delta pt="4" x="-19" y="-1"/>
-        <delta pt="5" x="40" y="-1"/>
+        <delta pt="5" x="63" y="-1"/>
         <delta pt="6" x="-19" y="-7"/>
         <delta pt="7" x="19" y="-7"/>
         <delta pt="8" x="19" y="4"/>
@@ -109877,11 +109877,11 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="-53" y="16"/>
-        <delta pt="1" x="-219" y="95"/>
+        <delta pt="1" x="-237" y="95"/>
         <delta pt="2" x="53" y="95"/>
-        <delta pt="3" x="219" y="16"/>
+        <delta pt="3" x="237" y="16"/>
         <delta pt="4" x="53" y="-64"/>
-        <delta pt="5" x="-219" y="-64"/>
+        <delta pt="5" x="-237" y="-64"/>
         <delta pt="6" x="53" y="-98"/>
         <delta pt="7" x="-53" y="-98"/>
         <delta pt="8" x="-53" y="100"/>
@@ -109894,11 +109894,11 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="7" y="0"/>
-        <delta pt="1" x="100" y="0"/>
+        <delta pt="1" x="114" y="0"/>
         <delta pt="2" x="-7" y="0"/>
-        <delta pt="3" x="-100" y="0"/>
+        <delta pt="3" x="-114" y="0"/>
         <delta pt="4" x="-7" y="0"/>
-        <delta pt="5" x="100" y="0"/>
+        <delta pt="5" x="114" y="0"/>
         <delta pt="6" x="-7" y="0"/>
         <delta pt="7" x="7" y="0"/>
         <delta pt="8" x="7" y="-63"/>
@@ -109911,11 +109911,11 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="33" y="0"/>
-        <delta pt="1" x="236" y="0"/>
+        <delta pt="1" x="230" y="0"/>
         <delta pt="2" x="281" y="0"/>
-        <delta pt="3" x="78" y="0"/>
+        <delta pt="3" x="84" y="0"/>
         <delta pt="4" x="281" y="0"/>
-        <delta pt="5" x="236" y="0"/>
+        <delta pt="5" x="230" y="0"/>
         <delta pt="6" x="281" y="0"/>
         <delta pt="7" x="33" y="0"/>
         <delta pt="8" x="33" y="5"/>
@@ -109928,11 +109928,11 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="-46" y="-58"/>
-        <delta pt="1" x="-344" y="-137"/>
+        <delta pt="1" x="-328" y="-137"/>
         <delta pt="2" x="-404" y="-137"/>
-        <delta pt="3" x="-106" y="-58"/>
+        <delta pt="3" x="-122" y="-58"/>
         <delta pt="4" x="-404" y="19"/>
-        <delta pt="5" x="-344" y="19"/>
+        <delta pt="5" x="-328" y="19"/>
         <delta pt="6" x="-404" y="72"/>
         <delta pt="7" x="-46" y="72"/>
         <delta pt="8" x="-46" y="56"/>
@@ -109946,11 +109946,11 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="-3" y="-32"/>
-        <delta pt="1" x="-15" y="-43"/>
+        <delta pt="1" x="-24" y="-43"/>
         <delta pt="2" x="3" y="-43"/>
-        <delta pt="3" x="15" y="-32"/>
+        <delta pt="3" x="24" y="-32"/>
         <delta pt="4" x="3" y="-20"/>
-        <delta pt="5" x="-15" y="-20"/>
+        <delta pt="5" x="-24" y="-20"/>
         <delta pt="6" x="3" y="17"/>
         <delta pt="7" x="-3" y="17"/>
         <delta pt="8" x="-3" y="15"/>
@@ -109964,11 +109964,11 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="6" y="0"/>
+        <delta pt="1" x="7" y="0"/>
         <delta pt="2" x="0" y="0"/>
-        <delta pt="3" x="-6" y="0"/>
+        <delta pt="3" x="-7" y="0"/>
         <delta pt="4" x="0" y="0"/>
-        <delta pt="5" x="6" y="0"/>
+        <delta pt="5" x="7" y="0"/>
         <delta pt="6" x="0" y="0"/>
         <delta pt="7" x="0" y="0"/>
         <delta pt="8" x="0" y="4"/>
@@ -109982,11 +109982,11 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="-13" y="5"/>
-        <delta pt="1" x="-31" y="12"/>
+        <delta pt="1" x="-32" y="12"/>
         <delta pt="2" x="13" y="12"/>
-        <delta pt="3" x="31" y="5"/>
+        <delta pt="3" x="32" y="5"/>
         <delta pt="4" x="13" y="-2"/>
-        <delta pt="5" x="-31" y="-2"/>
+        <delta pt="5" x="-32" y="-2"/>
         <delta pt="6" x="13" y="-7"/>
         <delta pt="7" x="-13" y="-7"/>
         <delta pt="8" x="-13" y="-10"/>
@@ -110000,11 +110000,11 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="19" y="5"/>
-        <delta pt="1" x="40" y="12"/>
+        <delta pt="1" x="63" y="12"/>
         <delta pt="2" x="-19" y="12"/>
-        <delta pt="3" x="-40" y="5"/>
+        <delta pt="3" x="-63" y="5"/>
         <delta pt="4" x="-19" y="-1"/>
-        <delta pt="5" x="40" y="-1"/>
+        <delta pt="5" x="63" y="-1"/>
         <delta pt="6" x="-19" y="-7"/>
         <delta pt="7" x="19" y="-7"/>
         <delta pt="8" x="19" y="4"/>
