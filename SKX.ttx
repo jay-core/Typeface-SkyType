@@ -600,12 +600,12 @@
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
     <fontRevision value="1.2"/>
-    <checkSumAdjustment value="0xa78b72d6"/>
+    <checkSumAdjustment value="0xcb1f578"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000001 00001011"/>
     <unitsPerEm value="2048"/>
     <created value="Wed Jun  2 07:00:00 1993"/>
-    <modified value="Sat Dec 19 18:06:27 2026"/>
+    <modified value="Sun Dec 20 04:24:03 2026"/>
     <xMin value="-1044"/>
     <yMin value="-847"/>
     <xMax value="1290"/>
@@ -837,29 +837,29 @@
     <mtx name="Zacute" width="1290" lsb="83"/>
     <mtx name="Zcaron" width="1290" lsb="83"/>
     <mtx name="Zdotaccent" width="1290" lsb="83"/>
-    <mtx name="a" width="1290" lsb="178"/>
+    <mtx name="a" width="1290" lsb="206"/>
     <mtx name="a.inferior" width="1290" lsb="342"/>
     <mtx name="a.superior" width="1290" lsb="342"/>
-    <mtx name="aacute" width="1290" lsb="178"/>
-    <mtx name="abreve" width="1290" lsb="178"/>
-    <mtx name="acircumflex" width="1290" lsb="178"/>
+    <mtx name="aacute" width="1290" lsb="206"/>
+    <mtx name="abreve" width="1290" lsb="206"/>
+    <mtx name="acircumflex" width="1290" lsb="206"/>
     <mtx name="acute" width="1290" lsb="386"/>
     <mtx name="acute.capheight" width="1290" lsb="361"/>
     <mtx name="acutecomb" width="0" lsb="-904"/>
-    <mtx name="adieresis" width="1290" lsb="178"/>
+    <mtx name="adieresis" width="1290" lsb="206"/>
     <mtx name="ae" width="1290" lsb="84"/>
-    <mtx name="agrave" width="1290" lsb="178"/>
-    <mtx name="amacron" width="1290" lsb="178"/>
+    <mtx name="agrave" width="1290" lsb="206"/>
+    <mtx name="amacron" width="1290" lsb="206"/>
     <mtx name="ampersand" width="1290" lsb="75"/>
-    <mtx name="aogonek" width="1290" lsb="221"/>
+    <mtx name="aogonek" width="1290" lsb="249"/>
     <mtx name="approxequal" width="1290" lsb="94"/>
     <mtx name="approxequal.oldstyle" width="1290" lsb="94"/>
-    <mtx name="aring" width="1290" lsb="178"/>
+    <mtx name="aring" width="1290" lsb="206"/>
     <mtx name="asciicircum" width="1290" lsb="171"/>
     <mtx name="asciitilde" width="1290" lsb="106"/>
     <mtx name="asterisk" width="1290" lsb="57"/>
     <mtx name="at" width="1290" lsb="78"/>
-    <mtx name="atilde" width="1290" lsb="178"/>
+    <mtx name="atilde" width="1290" lsb="206"/>
     <mtx name="b" width="1290" lsb="247"/>
     <mtx name="b.inferior" width="1290" lsb="315"/>
     <mtx name="b.superior" width="1290" lsb="315"/>
@@ -6121,68 +6121,68 @@
       <component glyphName="dot.accent.capheight" x="11" y="0" flags="0x4"/>
     </TTGlyph>
 
-    <TTGlyph name="a" xMin="178" yMin="-17" xMax="1016" yMax="1080">
+    <TTGlyph name="a" xMin="206" yMin="-17" xMax="1044" yMax="1080">
       <contour>
-        <pt x="1016" y="600" on="1"/>
-        <pt x="1016" y="343" on="0"/>
-        <pt x="1014" y="11" on="0"/>
-        <pt x="1014" y="-2" on="1"/>
-        <pt x="1003" y="-3" on="0"/>
-        <pt x="827" y="-17" on="0"/>
-        <pt x="693" y="-17" on="1"/>
-        <pt x="605" y="-17" on="0"/>
-        <pt x="430" y="15" on="0"/>
-        <pt x="367" y="44" on="1"/>
-        <pt x="282" y="83" on="0"/>
-        <pt x="178" y="218" on="0"/>
-        <pt x="178" y="313" on="1"/>
-        <pt x="178" y="412" on="0"/>
-        <pt x="301" y="559" on="0"/>
-        <pt x="411" y="604" on="1"/>
-        <pt x="481" y="633" on="0"/>
-        <pt x="710" y="678" on="0"/>
-        <pt x="857" y="689" on="1"/>
-        <pt x="850" y="772" on="0"/>
-        <pt x="780" y="877" on="0"/>
-        <pt x="713" y="905" on="1"/>
-        <pt x="666" y="924" on="0"/>
-        <pt x="552" y="940" on="0"/>
-        <pt x="476" y="940" on="1"/>
-        <pt x="427" y="940" on="0"/>
-        <pt x="360" y="936" on="0"/>
-        <pt x="305" y="933" on="1"/>
-        <pt x="322" y="1073" on="1"/>
-        <pt x="338" y="1074" on="0"/>
-        <pt x="431" y="1080" on="0"/>
-        <pt x="511" y="1080" on="1"/>
-        <pt x="636" y="1080" on="0"/>
-        <pt x="831" y="1026" on="0"/>
-        <pt x="895" y="969" on="1"/>
-        <pt x="955" y="914" on="0"/>
-        <pt x="1016" y="752" on="0"/>
+        <pt x="1044" y="600" on="1"/>
+        <pt x="1044" y="343" on="0"/>
+        <pt x="1042" y="11" on="0"/>
+        <pt x="1042" y="-2" on="1"/>
+        <pt x="1031" y="-3" on="0"/>
+        <pt x="855" y="-17" on="0"/>
+        <pt x="721" y="-17" on="1"/>
+        <pt x="633" y="-17" on="0"/>
+        <pt x="458" y="15" on="0"/>
+        <pt x="395" y="44" on="1"/>
+        <pt x="310" y="83" on="0"/>
+        <pt x="206" y="218" on="0"/>
+        <pt x="206" y="313" on="1"/>
+        <pt x="206" y="412" on="0"/>
+        <pt x="329" y="559" on="0"/>
+        <pt x="439" y="604" on="1"/>
+        <pt x="509" y="633" on="0"/>
+        <pt x="738" y="678" on="0"/>
+        <pt x="885" y="689" on="1"/>
+        <pt x="878" y="772" on="0"/>
+        <pt x="808" y="877" on="0"/>
+        <pt x="741" y="905" on="1"/>
+        <pt x="694" y="924" on="0"/>
+        <pt x="580" y="940" on="0"/>
+        <pt x="504" y="940" on="1"/>
+        <pt x="455" y="940" on="0"/>
+        <pt x="388" y="936" on="0"/>
+        <pt x="333" y="933" on="1"/>
+        <pt x="350" y="1073" on="1"/>
+        <pt x="366" y="1074" on="0"/>
+        <pt x="459" y="1080" on="0"/>
+        <pt x="539" y="1080" on="1"/>
+        <pt x="664" y="1080" on="0"/>
+        <pt x="859" y="1026" on="0"/>
+        <pt x="923" y="969" on="1"/>
+        <pt x="983" y="914" on="0"/>
+        <pt x="1044" y="752" on="0"/>
       </contour>
       <contour>
-        <pt x="858" y="347" on="1"/>
-        <pt x="858" y="384" on="0"/>
-        <pt x="857" y="493" on="0"/>
-        <pt x="857" y="563" on="1"/>
-        <pt x="808" y="561" on="0"/>
-        <pt x="575" y="529" on="0"/>
-        <pt x="496" y="498" on="1"/>
-        <pt x="434" y="476" on="0"/>
-        <pt x="344" y="387" on="0"/>
-        <pt x="344" y="322" on="1"/>
-        <pt x="344" y="251" on="0"/>
-        <pt x="422" y="163" on="0"/>
-        <pt x="491" y="139" on="1"/>
-        <pt x="542" y="122" on="0"/>
-        <pt x="668" y="106" on="0"/>
-        <pt x="739" y="106" on="1"/>
-        <pt x="760" y="106" on="0"/>
-        <pt x="822" y="108" on="0"/>
-        <pt x="857" y="109" on="1"/>
-        <pt x="857" y="117" on="0"/>
-        <pt x="858" y="242" on="0"/>
+        <pt x="886" y="347" on="1"/>
+        <pt x="886" y="384" on="0"/>
+        <pt x="885" y="493" on="0"/>
+        <pt x="885" y="563" on="1"/>
+        <pt x="836" y="561" on="0"/>
+        <pt x="603" y="529" on="0"/>
+        <pt x="524" y="498" on="1"/>
+        <pt x="462" y="476" on="0"/>
+        <pt x="372" y="387" on="0"/>
+        <pt x="372" y="322" on="1"/>
+        <pt x="372" y="251" on="0"/>
+        <pt x="450" y="163" on="0"/>
+        <pt x="519" y="139" on="1"/>
+        <pt x="570" y="122" on="0"/>
+        <pt x="696" y="106" on="0"/>
+        <pt x="767" y="106" on="1"/>
+        <pt x="788" y="106" on="0"/>
+        <pt x="850" y="108" on="0"/>
+        <pt x="885" y="109" on="1"/>
+        <pt x="885" y="117" on="0"/>
+        <pt x="886" y="242" on="0"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -6257,19 +6257,19 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="aacute" xMin="178" yMin="-17" xMax="1016" yMax="1563">
+    <TTGlyph name="aacute" xMin="206" yMin="-17" xMax="1044" yMax="1563">
       <component glyphName="a" x="0" y="0" flags="0x4"/>
-      <component glyphName="acute" x="47" y="0" flags="0x4"/>
+      <component glyphName="acute" x="75" y="0" flags="0x4"/>
     </TTGlyph>
 
-    <TTGlyph name="abreve" xMin="178" yMin="-17" xMax="1016" yMax="1556">
+    <TTGlyph name="abreve" xMin="206" yMin="-17" xMax="1044" yMax="1556">
       <component glyphName="a" x="0" y="0" flags="0x4"/>
-      <component glyphName="breve" x="-12" y="0" flags="0x4"/>
+      <component glyphName="breve" x="16" y="0" flags="0x4"/>
     </TTGlyph>
 
-    <TTGlyph name="acircumflex" xMin="178" yMin="-17" xMax="1016" yMax="1553">
+    <TTGlyph name="acircumflex" xMin="206" yMin="-17" xMax="1044" yMax="1553">
       <component glyphName="a" x="0" y="0" flags="0x4"/>
-      <component glyphName="circumflex" x="-39" y="0" flags="0x4"/>
+      <component glyphName="circumflex" x="-11" y="0" flags="0x4"/>
     </TTGlyph>
 
     <TTGlyph name="acute" xMin="386" yMin="1184" xMax="904" yMax="1563">
@@ -6296,9 +6296,9 @@
       <component glyphName="acute" x="-1290" y="0" flags="0x4"/>
     </TTGlyph>
 
-    <TTGlyph name="adieresis" xMin="178" yMin="-17" xMax="1016" yMax="1454">
+    <TTGlyph name="adieresis" xMin="206" yMin="-17" xMax="1044" yMax="1454">
       <component glyphName="a" x="0" y="0" flags="0x4"/>
-      <component glyphName="dieresis" x="-24" y="0" flags="0x4"/>
+      <component glyphName="dieresis" x="4" y="0" flags="0x4"/>
     </TTGlyph>
 
     <TTGlyph name="ae" xMin="84" yMin="-5" xMax="1215" yMax="1082">
@@ -6393,14 +6393,14 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="agrave" xMin="178" yMin="-17" xMax="1016" yMax="1563">
+    <TTGlyph name="agrave" xMin="206" yMin="-17" xMax="1044" yMax="1563">
       <component glyphName="a" x="0" y="0" flags="0x4"/>
-      <component glyphName="grave" x="-132" y="0" flags="0x4"/>
+      <component glyphName="grave" x="-104" y="0" flags="0x4"/>
     </TTGlyph>
 
-    <TTGlyph name="amacron" xMin="178" yMin="-17" xMax="1016" yMax="1426">
+    <TTGlyph name="amacron" xMin="206" yMin="-17" xMax="1044" yMax="1426">
       <component glyphName="a" x="0" y="0" flags="0x4"/>
-      <component glyphName="macron" x="-13" y="0" flags="0x4"/>
+      <component glyphName="macron" x="15" y="0" flags="0x4"/>
     </TTGlyph>
 
     <TTGlyph name="ampersand" xMin="75" yMin="-33" xMax="1215" yMax="1524">
@@ -6480,90 +6480,90 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="aogonek" xMin="221" yMin="-354" xMax="1059" yMax="1066">
+    <TTGlyph name="aogonek" xMin="249" yMin="-354" xMax="1087" yMax="1066">
       <contour>
-        <pt x="830" y="338" on="1"/>
-        <pt x="830" y="422" on="0"/>
-        <pt x="829" y="496" on="0"/>
-        <pt x="829" y="555" on="1"/>
-        <pt x="789" y="553" on="0"/>
-        <pt x="591" y="521" on="0"/>
-        <pt x="515" y="490" on="1"/>
-        <pt x="462" y="468" on="0"/>
-        <pt x="381" y="377" on="0"/>
-        <pt x="381" y="315" on="1"/>
-        <pt x="381" y="248" on="0"/>
-        <pt x="451" y="160" on="0"/>
-        <pt x="508" y="138" on="1"/>
-        <pt x="555" y="120" on="0"/>
-        <pt x="668" y="103" on="0"/>
-        <pt x="729" y="103" on="1"/>
-        <pt x="748" y="103" on="0"/>
-        <pt x="801" y="104" on="0"/>
-        <pt x="829" y="106" on="1"/>
-        <pt x="829" y="114" on="0"/>
-        <pt x="830" y="241" on="0"/>
+        <pt x="858" y="338" on="1"/>
+        <pt x="858" y="422" on="0"/>
+        <pt x="857" y="496" on="0"/>
+        <pt x="857" y="555" on="1"/>
+        <pt x="817" y="553" on="0"/>
+        <pt x="619" y="521" on="0"/>
+        <pt x="543" y="490" on="1"/>
+        <pt x="490" y="468" on="0"/>
+        <pt x="409" y="377" on="0"/>
+        <pt x="409" y="315" on="1"/>
+        <pt x="409" y="248" on="0"/>
+        <pt x="479" y="160" on="0"/>
+        <pt x="536" y="138" on="1"/>
+        <pt x="583" y="120" on="0"/>
+        <pt x="696" y="103" on="0"/>
+        <pt x="757" y="103" on="1"/>
+        <pt x="776" y="103" on="0"/>
+        <pt x="829" y="104" on="0"/>
+        <pt x="857" y="106" on="1"/>
+        <pt x="857" y="114" on="0"/>
+        <pt x="858" y="241" on="0"/>
       </contour>
       <contour>
-        <pt x="849" y="-12" on="1"/>
-        <pt x="846" y="-32" on="0"/>
-        <pt x="844" y="-68" on="0"/>
-        <pt x="844" y="-81" on="1"/>
-        <pt x="844" y="-120" on="0"/>
-        <pt x="861" y="-172" on="0"/>
-        <pt x="876" y="-189" on="1"/>
-        <pt x="896" y="-211" on="0"/>
-        <pt x="986" y="-243" on="0"/>
-        <pt x="1059" y="-243" on="1"/>
-        <pt x="1019" y="-354" on="1"/>
-        <pt x="952" y="-353" on="0"/>
-        <pt x="846" y="-321" on="0"/>
-        <pt x="814" y="-297" on="1"/>
-        <pt x="764" y="-260" on="0"/>
-        <pt x="724" y="-160" on="0"/>
-        <pt x="724" y="-96" on="1"/>
-        <pt x="724" y="-79" on="0"/>
-        <pt x="729" y="-35" on="0"/>
-        <pt x="732" y="-16" on="1"/>
-        <pt x="722" y="-16" on="0"/>
-        <pt x="699" y="-15" on="0"/>
-        <pt x="688" y="-15" on="1"/>
-        <pt x="608" y="-14" on="0"/>
-        <pt x="451" y="17" on="0"/>
-        <pt x="393" y="46" on="1"/>
-        <pt x="318" y="83" on="0"/>
-        <pt x="221" y="216" on="0"/>
-        <pt x="221" y="308" on="1"/>
-        <pt x="221" y="405" on="0"/>
-        <pt x="334" y="548" on="0"/>
-        <pt x="433" y="592" on="1"/>
-        <pt x="496" y="620" on="0"/>
-        <pt x="698" y="665" on="0"/>
-        <pt x="829" y="678" on="1"/>
-        <pt x="824" y="761" on="0"/>
-        <pt x="762" y="866" on="0"/>
-        <pt x="702" y="894" on="1"/>
-        <pt x="657" y="916" on="0"/>
-        <pt x="546" y="932" on="0"/>
-        <pt x="475" y="932" on="1"/>
-        <pt x="437" y="932" on="0"/>
-        <pt x="380" y="928" on="0"/>
-        <pt x="335" y="926" on="1"/>
-        <pt x="351" y="1060" on="1"/>
-        <pt x="366" y="1061" on="0"/>
-        <pt x="444" y="1066" on="0"/>
-        <pt x="512" y="1066" on="1"/>
-        <pt x="632" y="1066" on="0"/>
-        <pt x="816" y="1011" on="0"/>
-        <pt x="875" y="952" on="1"/>
-        <pt x="930" y="897" on="0"/>
-        <pt x="983" y="741" on="0"/>
-        <pt x="983" y="596" on="1"/>
-        <pt x="983" y="365" on="0"/>
-        <pt x="981" y="17" on="0"/>
-        <pt x="981" y="-2" on="1"/>
-        <pt x="973" y="-2" on="0"/>
-        <pt x="901" y="-9" on="0"/>
+        <pt x="877" y="-12" on="1"/>
+        <pt x="874" y="-32" on="0"/>
+        <pt x="872" y="-68" on="0"/>
+        <pt x="872" y="-81" on="1"/>
+        <pt x="872" y="-120" on="0"/>
+        <pt x="889" y="-172" on="0"/>
+        <pt x="904" y="-189" on="1"/>
+        <pt x="924" y="-211" on="0"/>
+        <pt x="1014" y="-243" on="0"/>
+        <pt x="1087" y="-243" on="1"/>
+        <pt x="1047" y="-354" on="1"/>
+        <pt x="980" y="-353" on="0"/>
+        <pt x="874" y="-321" on="0"/>
+        <pt x="842" y="-297" on="1"/>
+        <pt x="792" y="-260" on="0"/>
+        <pt x="752" y="-160" on="0"/>
+        <pt x="752" y="-96" on="1"/>
+        <pt x="752" y="-79" on="0"/>
+        <pt x="757" y="-35" on="0"/>
+        <pt x="760" y="-16" on="1"/>
+        <pt x="750" y="-16" on="0"/>
+        <pt x="727" y="-15" on="0"/>
+        <pt x="716" y="-15" on="1"/>
+        <pt x="636" y="-14" on="0"/>
+        <pt x="479" y="17" on="0"/>
+        <pt x="421" y="46" on="1"/>
+        <pt x="346" y="83" on="0"/>
+        <pt x="249" y="216" on="0"/>
+        <pt x="249" y="308" on="1"/>
+        <pt x="249" y="405" on="0"/>
+        <pt x="362" y="548" on="0"/>
+        <pt x="461" y="592" on="1"/>
+        <pt x="524" y="620" on="0"/>
+        <pt x="726" y="665" on="0"/>
+        <pt x="857" y="678" on="1"/>
+        <pt x="852" y="761" on="0"/>
+        <pt x="790" y="866" on="0"/>
+        <pt x="730" y="894" on="1"/>
+        <pt x="685" y="916" on="0"/>
+        <pt x="574" y="932" on="0"/>
+        <pt x="503" y="932" on="1"/>
+        <pt x="465" y="932" on="0"/>
+        <pt x="408" y="928" on="0"/>
+        <pt x="363" y="926" on="1"/>
+        <pt x="379" y="1060" on="1"/>
+        <pt x="394" y="1061" on="0"/>
+        <pt x="472" y="1066" on="0"/>
+        <pt x="540" y="1066" on="1"/>
+        <pt x="660" y="1066" on="0"/>
+        <pt x="844" y="1011" on="0"/>
+        <pt x="903" y="952" on="1"/>
+        <pt x="958" y="897" on="0"/>
+        <pt x="1011" y="741" on="0"/>
+        <pt x="1011" y="596" on="1"/>
+        <pt x="1011" y="365" on="0"/>
+        <pt x="1009" y="17" on="0"/>
+        <pt x="1009" y="-2" on="1"/>
+        <pt x="1001" y="-2" on="0"/>
+        <pt x="929" y="-9" on="0"/>
       </contour>
       <instructions/>
     </TTGlyph>
@@ -6712,9 +6712,9 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="aring" xMin="178" yMin="-17" xMax="1016" yMax="1566">
+    <TTGlyph name="aring" xMin="206" yMin="-17" xMax="1044" yMax="1566">
       <component glyphName="a" x="0" y="0" flags="0x4"/>
-      <component glyphName="ring" x="-10" y="0" flags="0x4"/>
+      <component glyphName="ring" x="18" y="0" flags="0x4"/>
     </TTGlyph>
 
     <TTGlyph name="asciicircum" xMin="171" yMin="457" xMax="1119" yMax="1420">
@@ -6897,9 +6897,9 @@
       <instructions/>
     </TTGlyph>
 
-    <TTGlyph name="atilde" xMin="178" yMin="-17" xMax="1016" yMax="1524">
+    <TTGlyph name="atilde" xMin="206" yMin="-17" xMax="1044" yMax="1524">
       <component glyphName="a" x="0" y="0" flags="0x4"/>
-      <component glyphName="tilde" x="-12" y="0" flags="0x4"/>
+      <component glyphName="tilde" x="16" y="0" flags="0x4"/>
     </TTGlyph>
 
     <TTGlyph name="b" xMin="247" yMin="-18" xMax="1143" yMax="1553">
@@ -59877,64 +59877,64 @@
     <glyphVariations glyph="a">
       <tuple>
         <coord axis="wght" value="1.0"/>
-        <delta pt="0" x="118" y="-99"/>
-        <delta pt="1" x="118" y="-30"/>
-        <delta pt="2" x="121" y="41"/>
-        <delta pt="3" x="121" y="3"/>
-        <delta pt="4" x="99" y="0"/>
-        <delta pt="5" x="8" y="-1"/>
-        <delta pt="6" x="58" y="-1"/>
-        <delta pt="7" x="63" y="-1"/>
-        <delta pt="8" x="-23" y="-4"/>
-        <delta pt="9" x="-44" y="5"/>
-        <delta pt="10" x="-55" y="9"/>
-        <delta pt="11" x="-47" y="13"/>
-        <delta pt="12" x="-47" y="1"/>
-        <delta pt="13" x="-47" y="-3"/>
-        <delta pt="14" x="-84" y="-19"/>
-        <delta pt="15" x="-76" y="-17"/>
-        <delta pt="16" x="-65" y="-13"/>
-        <delta pt="17" x="-110" y="-33"/>
-        <delta pt="18" x="-223" y="-39"/>
-        <delta pt="19" x="-216" y="-95"/>
-        <delta pt="20" x="-168" y="-168"/>
-        <delta pt="21" x="-138" y="-182"/>
-        <delta pt="22" x="-116" y="-191"/>
-        <delta pt="23" x="-87" y="-199"/>
-        <delta pt="24" x="-68" y="-199"/>
-        <delta pt="25" x="-84" y="-199"/>
-        <delta pt="26" x="-97" y="-197"/>
-        <delta pt="27" x="-79" y="-194"/>
-        <delta pt="28" x="-57" y="10"/>
-        <delta pt="29" x="-47" y="9"/>
-        <delta pt="30" x="-86" y="3"/>
-        <delta pt="31" x="-104" y="3"/>
-        <delta pt="32" x="3" y="3"/>
-        <delta pt="33" x="70" y="-25"/>
-        <delta pt="34" x="97" y="-55"/>
-        <delta pt="35" x="120" y="-79"/>
-        <delta pt="36" x="118" y="-116"/>
-        <delta pt="37" x="-189" y="25"/>
-        <delta pt="38" x="-189" y="29"/>
-        <delta pt="39" x="-188" y="-27"/>
-        <delta pt="40" x="-188" y="-72"/>
-        <delta pt="41" x="-150" y="-70"/>
-        <delta pt="42" x="51" y="-49"/>
-        <delta pt="43" x="112" y="-34"/>
-        <delta pt="44" x="165" y="-24"/>
-        <delta pt="45" x="235" y="15"/>
-        <delta pt="46" x="235" y="50"/>
-        <delta pt="47" x="235" y="87"/>
-        <delta pt="48" x="176" y="131"/>
-        <delta pt="49" x="120" y="137"/>
-        <delta pt="50" x="76" y="144"/>
-        <delta pt="51" x="-27" y="147"/>
-        <delta pt="52" x="-80" y="147"/>
-        <delta pt="53" x="-98" y="147"/>
-        <delta pt="54" x="-155" y="145"/>
-        <delta pt="55" x="-188" y="144"/>
-        <delta pt="56" x="-188" y="161"/>
-        <delta pt="57" x="-189" y="100"/>
+        <delta pt="0" x="89" y="-99"/>
+        <delta pt="1" x="89" y="-30"/>
+        <delta pt="2" x="92" y="41"/>
+        <delta pt="3" x="92" y="3"/>
+        <delta pt="4" x="70" y="0"/>
+        <delta pt="5" x="-21" y="-1"/>
+        <delta pt="6" x="29" y="-1"/>
+        <delta pt="7" x="34" y="-1"/>
+        <delta pt="8" x="-52" y="-4"/>
+        <delta pt="9" x="-73" y="5"/>
+        <delta pt="10" x="-84" y="9"/>
+        <delta pt="11" x="-76" y="13"/>
+        <delta pt="12" x="-76" y="1"/>
+        <delta pt="13" x="-76" y="-3"/>
+        <delta pt="14" x="-113" y="-19"/>
+        <delta pt="15" x="-105" y="-17"/>
+        <delta pt="16" x="-94" y="-13"/>
+        <delta pt="17" x="-139" y="-33"/>
+        <delta pt="18" x="-252" y="-39"/>
+        <delta pt="19" x="-245" y="-95"/>
+        <delta pt="20" x="-197" y="-168"/>
+        <delta pt="21" x="-167" y="-182"/>
+        <delta pt="22" x="-145" y="-191"/>
+        <delta pt="23" x="-116" y="-199"/>
+        <delta pt="24" x="-97" y="-199"/>
+        <delta pt="25" x="-113" y="-199"/>
+        <delta pt="26" x="-126" y="-197"/>
+        <delta pt="27" x="-108" y="-194"/>
+        <delta pt="28" x="-86" y="10"/>
+        <delta pt="29" x="-76" y="9"/>
+        <delta pt="30" x="-115" y="3"/>
+        <delta pt="31" x="-133" y="3"/>
+        <delta pt="32" x="-26" y="3"/>
+        <delta pt="33" x="41" y="-25"/>
+        <delta pt="34" x="68" y="-55"/>
+        <delta pt="35" x="91" y="-79"/>
+        <delta pt="36" x="89" y="-116"/>
+        <delta pt="37" x="-218" y="25"/>
+        <delta pt="38" x="-218" y="29"/>
+        <delta pt="39" x="-217" y="-27"/>
+        <delta pt="40" x="-217" y="-72"/>
+        <delta pt="41" x="-179" y="-70"/>
+        <delta pt="42" x="22" y="-49"/>
+        <delta pt="43" x="83" y="-34"/>
+        <delta pt="44" x="136" y="-24"/>
+        <delta pt="45" x="206" y="15"/>
+        <delta pt="46" x="206" y="50"/>
+        <delta pt="47" x="206" y="87"/>
+        <delta pt="48" x="147" y="131"/>
+        <delta pt="49" x="91" y="137"/>
+        <delta pt="50" x="47" y="144"/>
+        <delta pt="51" x="-56" y="147"/>
+        <delta pt="52" x="-109" y="147"/>
+        <delta pt="53" x="-127" y="147"/>
+        <delta pt="54" x="-184" y="145"/>
+        <delta pt="55" x="-217" y="144"/>
+        <delta pt="56" x="-217" y="161"/>
+        <delta pt="57" x="-218" y="100"/>
         <delta pt="58" x="0" y="0"/>
         <delta pt="59" x="0" y="0"/>
         <delta pt="60" x="0" y="0"/>
@@ -59942,64 +59942,64 @@
       </tuple>
       <tuple>
         <coord axis="wght" value="-1.0"/>
-        <delta pt="0" x="7" y="10"/>
-        <delta pt="1" x="7" y="129"/>
-        <delta pt="2" x="9" y="27"/>
-        <delta pt="3" x="9" y="1"/>
-        <delta pt="4" x="-18" y="1"/>
-        <delta pt="5" x="-34" y="4"/>
-        <delta pt="6" x="38" y="4"/>
-        <delta pt="7" x="22" y="4"/>
-        <delta pt="8" x="11" y="-4"/>
-        <delta pt="9" x="5" y="-3"/>
-        <delta pt="10" x="-6" y="0"/>
-        <delta pt="11" x="7" y="0"/>
-        <delta pt="12" x="7" y="-15"/>
-        <delta pt="13" x="7" y="-29"/>
-        <delta pt="14" x="-11" y="-44"/>
-        <delta pt="15" x="-8" y="-43"/>
-        <delta pt="16" x="4" y="-38"/>
-        <delta pt="17" x="-1" y="-41"/>
-        <delta pt="18" x="89" y="-30"/>
-        <delta pt="19" x="89" y="-8"/>
-        <delta pt="20" x="81" y="22"/>
-        <delta pt="21" x="75" y="36"/>
-        <delta pt="22" x="68" y="47"/>
-        <delta pt="23" x="34" y="63"/>
-        <delta pt="24" x="14" y="63"/>
-        <delta pt="25" x="2" y="63"/>
-        <delta pt="26" x="-15" y="64"/>
-        <delta pt="27" x="12" y="66"/>
-        <delta pt="28" x="4" y="-2"/>
-        <delta pt="29" x="8" y="-2"/>
-        <delta pt="30" x="-16" y="-5"/>
-        <delta pt="31" x="-30" y="-5"/>
-        <delta pt="32" x="-10" y="-5"/>
-        <delta pt="33" x="9" y="-13"/>
-        <delta pt="34" x="10" y="-19"/>
-        <delta pt="35" x="9" y="-20"/>
-        <delta pt="36" x="7" y="-16"/>
-        <delta pt="37" x="88" y="-25"/>
-        <delta pt="38" x="88" y="13"/>
-        <delta pt="39" x="89" y="40"/>
-        <delta pt="40" x="89" y="28"/>
-        <delta pt="41" x="-6" y="21"/>
-        <delta pt="42" x="-51" y="10"/>
-        <delta pt="43" x="-59" y="5"/>
-        <delta pt="44" x="-85" y="-8"/>
-        <delta pt="45" x="-78" y="-23"/>
-        <delta pt="46" x="-78" y="-19"/>
-        <delta pt="47" x="-78" y="-23"/>
-        <delta pt="48" x="-73" y="-42"/>
-        <delta pt="49" x="-53" y="-50"/>
-        <delta pt="50" x="-48" y="-53"/>
-        <delta pt="51" x="-3" y="-53"/>
-        <delta pt="52" x="45" y="-53"/>
-        <delta pt="53" x="45" y="-53"/>
-        <delta pt="54" x="69" y="-52"/>
-        <delta pt="55" x="88" y="-48"/>
-        <delta pt="56" x="88" y="-39"/>
-        <delta pt="57" x="88" y="-1"/>
+        <delta pt="0" x="0" y="10"/>
+        <delta pt="1" x="0" y="129"/>
+        <delta pt="2" x="2" y="27"/>
+        <delta pt="3" x="2" y="1"/>
+        <delta pt="4" x="-25" y="1"/>
+        <delta pt="5" x="-41" y="4"/>
+        <delta pt="6" x="31" y="4"/>
+        <delta pt="7" x="15" y="4"/>
+        <delta pt="8" x="4" y="-4"/>
+        <delta pt="9" x="-2" y="-3"/>
+        <delta pt="10" x="-13" y="0"/>
+        <delta pt="11" x="0" y="0"/>
+        <delta pt="12" x="0" y="-15"/>
+        <delta pt="13" x="0" y="-29"/>
+        <delta pt="14" x="-18" y="-44"/>
+        <delta pt="15" x="-15" y="-43"/>
+        <delta pt="16" x="-3" y="-38"/>
+        <delta pt="17" x="-8" y="-41"/>
+        <delta pt="18" x="82" y="-30"/>
+        <delta pt="19" x="82" y="-8"/>
+        <delta pt="20" x="74" y="22"/>
+        <delta pt="21" x="68" y="36"/>
+        <delta pt="22" x="61" y="47"/>
+        <delta pt="23" x="27" y="63"/>
+        <delta pt="24" x="7" y="63"/>
+        <delta pt="25" x="-5" y="63"/>
+        <delta pt="26" x="-22" y="64"/>
+        <delta pt="27" x="5" y="66"/>
+        <delta pt="28" x="-3" y="-2"/>
+        <delta pt="29" x="1" y="-2"/>
+        <delta pt="30" x="-23" y="-5"/>
+        <delta pt="31" x="-37" y="-5"/>
+        <delta pt="32" x="-17" y="-5"/>
+        <delta pt="33" x="2" y="-13"/>
+        <delta pt="34" x="3" y="-19"/>
+        <delta pt="35" x="2" y="-20"/>
+        <delta pt="36" x="0" y="-16"/>
+        <delta pt="37" x="81" y="-25"/>
+        <delta pt="38" x="81" y="13"/>
+        <delta pt="39" x="82" y="40"/>
+        <delta pt="40" x="82" y="28"/>
+        <delta pt="41" x="-13" y="21"/>
+        <delta pt="42" x="-58" y="10"/>
+        <delta pt="43" x="-66" y="5"/>
+        <delta pt="44" x="-92" y="-8"/>
+        <delta pt="45" x="-85" y="-23"/>
+        <delta pt="46" x="-85" y="-19"/>
+        <delta pt="47" x="-85" y="-23"/>
+        <delta pt="48" x="-80" y="-42"/>
+        <delta pt="49" x="-60" y="-50"/>
+        <delta pt="50" x="-55" y="-53"/>
+        <delta pt="51" x="-10" y="-53"/>
+        <delta pt="52" x="38" y="-53"/>
+        <delta pt="53" x="38" y="-53"/>
+        <delta pt="54" x="62" y="-52"/>
+        <delta pt="55" x="81" y="-48"/>
+        <delta pt="56" x="81" y="-39"/>
+        <delta pt="57" x="81" y="-1"/>
         <delta pt="58" x="0" y="0"/>
         <delta pt="59" x="0" y="0"/>
         <delta pt="60" x="0" y="0"/>
@@ -60007,64 +60007,64 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="259" y="-6"/>
-        <delta pt="1" x="259" y="45"/>
-        <delta pt="2" x="259" y="4"/>
-        <delta pt="3" x="259" y="0"/>
-        <delta pt="4" x="250" y="-1"/>
-        <delta pt="5" x="192" y="0"/>
-        <delta pt="6" x="213" y="0"/>
-        <delta pt="7" x="157" y="0"/>
-        <delta pt="8" x="113" y="-3"/>
-        <delta pt="9" x="97" y="-2"/>
-        <delta pt="10" x="71" y="1"/>
-        <delta pt="11" x="55" y="6"/>
-        <delta pt="12" x="55" y="-2"/>
-        <delta pt="13" x="55" y="0"/>
-        <delta pt="14" x="77" y="10"/>
-        <delta pt="15" x="115" y="7"/>
-        <delta pt="16" x="147" y="7"/>
-        <delta pt="17" x="223" y="4"/>
-        <delta pt="18" x="236" y="2"/>
-        <delta pt="19" x="234" y="-3"/>
-        <delta pt="20" x="212" y="-10"/>
-        <delta pt="21" x="195" y="-11"/>
-        <delta pt="22" x="180" y="-9"/>
-        <delta pt="23" x="150" y="-10"/>
-        <delta pt="24" x="132" y="-10"/>
-        <delta pt="25" x="104" y="-10"/>
-        <delta pt="26" x="78" y="-10"/>
-        <delta pt="27" x="87" y="-10"/>
-        <delta pt="28" x="91" y="-3"/>
-        <delta pt="29" x="99" y="-3"/>
-        <delta pt="30" x="118" y="0"/>
-        <delta pt="31" x="133" y="0"/>
-        <delta pt="32" x="172" y="0"/>
-        <delta pt="33" x="215" y="-2"/>
-        <delta pt="34" x="227" y="0"/>
-        <delta pt="35" x="241" y="2"/>
-        <delta pt="36" x="259" y="-11"/>
-        <delta pt="37" x="238" y="9"/>
-        <delta pt="38" x="238" y="20"/>
-        <delta pt="39" x="237" y="20"/>
-        <delta pt="40" x="237" y="-9"/>
-        <delta pt="41" x="204" y="-9"/>
-        <delta pt="42" x="148" y="-4"/>
-        <delta pt="43" x="126" y="1"/>
-        <delta pt="44" x="75" y="-5"/>
-        <delta pt="45" x="78" y="-11"/>
-        <delta pt="46" x="78" y="1"/>
-        <delta pt="47" x="78" y="8"/>
-        <delta pt="48" x="95" y="9"/>
-        <delta pt="49" x="121" y="7"/>
-        <delta pt="50" x="128" y="9"/>
-        <delta pt="51" x="161" y="13"/>
-        <delta pt="52" x="201" y="13"/>
-        <delta pt="53" x="205" y="13"/>
-        <delta pt="54" x="218" y="13"/>
-        <delta pt="55" x="237" y="16"/>
-        <delta pt="56" x="237" y="10"/>
-        <delta pt="57" x="238" y="15"/>
+        <delta pt="0" x="254" y="-6"/>
+        <delta pt="1" x="254" y="45"/>
+        <delta pt="2" x="254" y="4"/>
+        <delta pt="3" x="254" y="0"/>
+        <delta pt="4" x="245" y="-1"/>
+        <delta pt="5" x="187" y="0"/>
+        <delta pt="6" x="208" y="0"/>
+        <delta pt="7" x="152" y="0"/>
+        <delta pt="8" x="108" y="-3"/>
+        <delta pt="9" x="92" y="-2"/>
+        <delta pt="10" x="66" y="1"/>
+        <delta pt="11" x="50" y="6"/>
+        <delta pt="12" x="50" y="-2"/>
+        <delta pt="13" x="50" y="0"/>
+        <delta pt="14" x="72" y="10"/>
+        <delta pt="15" x="110" y="7"/>
+        <delta pt="16" x="142" y="7"/>
+        <delta pt="17" x="218" y="4"/>
+        <delta pt="18" x="231" y="2"/>
+        <delta pt="19" x="229" y="-3"/>
+        <delta pt="20" x="207" y="-10"/>
+        <delta pt="21" x="190" y="-11"/>
+        <delta pt="22" x="175" y="-9"/>
+        <delta pt="23" x="145" y="-10"/>
+        <delta pt="24" x="127" y="-10"/>
+        <delta pt="25" x="99" y="-10"/>
+        <delta pt="26" x="73" y="-10"/>
+        <delta pt="27" x="82" y="-10"/>
+        <delta pt="28" x="86" y="-3"/>
+        <delta pt="29" x="94" y="-3"/>
+        <delta pt="30" x="113" y="0"/>
+        <delta pt="31" x="128" y="0"/>
+        <delta pt="32" x="167" y="0"/>
+        <delta pt="33" x="210" y="-2"/>
+        <delta pt="34" x="222" y="0"/>
+        <delta pt="35" x="236" y="2"/>
+        <delta pt="36" x="254" y="-11"/>
+        <delta pt="37" x="233" y="9"/>
+        <delta pt="38" x="233" y="20"/>
+        <delta pt="39" x="232" y="20"/>
+        <delta pt="40" x="232" y="-9"/>
+        <delta pt="41" x="199" y="-9"/>
+        <delta pt="42" x="143" y="-4"/>
+        <delta pt="43" x="121" y="1"/>
+        <delta pt="44" x="70" y="-5"/>
+        <delta pt="45" x="73" y="-11"/>
+        <delta pt="46" x="73" y="1"/>
+        <delta pt="47" x="73" y="8"/>
+        <delta pt="48" x="90" y="9"/>
+        <delta pt="49" x="116" y="7"/>
+        <delta pt="50" x="123" y="9"/>
+        <delta pt="51" x="156" y="13"/>
+        <delta pt="52" x="196" y="13"/>
+        <delta pt="53" x="200" y="13"/>
+        <delta pt="54" x="213" y="13"/>
+        <delta pt="55" x="232" y="16"/>
+        <delta pt="56" x="232" y="10"/>
+        <delta pt="57" x="233" y="15"/>
         <delta pt="58" x="0" y="0"/>
         <delta pt="59" x="314" y="0"/>
         <delta pt="60" x="0" y="0"/>
@@ -60072,64 +60072,64 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-351" y="12"/>
-        <delta pt="1" x="-351" y="125"/>
-        <delta pt="2" x="-349" y="33"/>
-        <delta pt="3" x="-349" y="2"/>
-        <delta pt="4" x="-367" y="-2"/>
-        <delta pt="5" x="-271" y="4"/>
-        <delta pt="6" x="-193" y="4"/>
-        <delta pt="7" x="-181" y="4"/>
-        <delta pt="8" x="-130" y="5"/>
-        <delta pt="9" x="-120" y="11"/>
-        <delta pt="10" x="-92" y="9"/>
-        <delta pt="11" x="-58" y="5"/>
-        <delta pt="12" x="-58" y="-5"/>
-        <delta pt="13" x="-58" y="-11"/>
-        <delta pt="14" x="-98" y="-24"/>
-        <delta pt="15" x="-139" y="-22"/>
-        <delta pt="16" x="-173" y="-26"/>
-        <delta pt="17" x="-266" y="-19"/>
-        <delta pt="18" x="-327" y="-14"/>
-        <delta pt="19" x="-322" y="-5"/>
-        <delta pt="20" x="-289" y="-3"/>
-        <delta pt="21" x="-264" y="2"/>
-        <delta pt="22" x="-255" y="13"/>
-        <delta pt="23" x="-246" y="15"/>
-        <delta pt="24" x="-227" y="15"/>
-        <delta pt="25" x="-195" y="15"/>
-        <delta pt="26" x="-149" y="18"/>
-        <delta pt="27" x="-106" y="21"/>
-        <delta pt="28" x="-109" y="4"/>
-        <delta pt="29" x="-114" y="4"/>
-        <delta pt="30" x="-177" y="0"/>
-        <delta pt="31" x="-223" y="0"/>
-        <delta pt="32" x="-240" y="0"/>
-        <delta pt="33" x="-285" y="-12"/>
-        <delta pt="34" x="-302" y="-20"/>
-        <delta pt="35" x="-320" y="-23"/>
-        <delta pt="36" x="-351" y="-7"/>
-        <delta pt="37" x="-328" y="-19"/>
-        <delta pt="38" x="-328" y="3"/>
-        <delta pt="39" x="-327" y="41"/>
-        <delta pt="40" x="-327" y="-5"/>
-        <delta pt="41" x="-314" y="-8"/>
-        <delta pt="42" x="-189" y="-13"/>
-        <delta pt="43" x="-149" y="-8"/>
-        <delta pt="44" x="-125" y="-12"/>
-        <delta pt="45" x="-84" y="-22"/>
-        <delta pt="46" x="-84" y="-13"/>
-        <delta pt="47" x="-84" y="0"/>
-        <delta pt="48" x="-119" y="-1"/>
-        <delta pt="49" x="-157" y="2"/>
-        <delta pt="50" x="-178" y="-3"/>
-        <delta pt="51" x="-230" y="-9"/>
-        <delta pt="52" x="-260" y="-9"/>
-        <delta pt="53" x="-270" y="-9"/>
-        <delta pt="54" x="-307" y="-11"/>
-        <delta pt="55" x="-327" y="-10"/>
-        <delta pt="56" x="-327" y="-1"/>
-        <delta pt="57" x="-328" y="10"/>
+        <delta pt="0" x="-365" y="12"/>
+        <delta pt="1" x="-365" y="125"/>
+        <delta pt="2" x="-363" y="33"/>
+        <delta pt="3" x="-363" y="2"/>
+        <delta pt="4" x="-381" y="-2"/>
+        <delta pt="5" x="-285" y="4"/>
+        <delta pt="6" x="-207" y="4"/>
+        <delta pt="7" x="-195" y="4"/>
+        <delta pt="8" x="-144" y="5"/>
+        <delta pt="9" x="-134" y="11"/>
+        <delta pt="10" x="-106" y="9"/>
+        <delta pt="11" x="-72" y="5"/>
+        <delta pt="12" x="-72" y="-5"/>
+        <delta pt="13" x="-72" y="-11"/>
+        <delta pt="14" x="-112" y="-24"/>
+        <delta pt="15" x="-153" y="-22"/>
+        <delta pt="16" x="-187" y="-26"/>
+        <delta pt="17" x="-280" y="-19"/>
+        <delta pt="18" x="-341" y="-14"/>
+        <delta pt="19" x="-336" y="-5"/>
+        <delta pt="20" x="-303" y="-3"/>
+        <delta pt="21" x="-278" y="2"/>
+        <delta pt="22" x="-269" y="13"/>
+        <delta pt="23" x="-260" y="15"/>
+        <delta pt="24" x="-241" y="15"/>
+        <delta pt="25" x="-209" y="15"/>
+        <delta pt="26" x="-163" y="18"/>
+        <delta pt="27" x="-120" y="21"/>
+        <delta pt="28" x="-123" y="4"/>
+        <delta pt="29" x="-128" y="4"/>
+        <delta pt="30" x="-191" y="0"/>
+        <delta pt="31" x="-237" y="0"/>
+        <delta pt="32" x="-254" y="0"/>
+        <delta pt="33" x="-299" y="-12"/>
+        <delta pt="34" x="-316" y="-20"/>
+        <delta pt="35" x="-334" y="-23"/>
+        <delta pt="36" x="-365" y="-7"/>
+        <delta pt="37" x="-342" y="-19"/>
+        <delta pt="38" x="-342" y="3"/>
+        <delta pt="39" x="-341" y="41"/>
+        <delta pt="40" x="-341" y="-5"/>
+        <delta pt="41" x="-328" y="-8"/>
+        <delta pt="42" x="-203" y="-13"/>
+        <delta pt="43" x="-163" y="-8"/>
+        <delta pt="44" x="-139" y="-12"/>
+        <delta pt="45" x="-98" y="-22"/>
+        <delta pt="46" x="-98" y="-13"/>
+        <delta pt="47" x="-98" y="0"/>
+        <delta pt="48" x="-133" y="-1"/>
+        <delta pt="49" x="-171" y="2"/>
+        <delta pt="50" x="-192" y="-3"/>
+        <delta pt="51" x="-244" y="-9"/>
+        <delta pt="52" x="-274" y="-9"/>
+        <delta pt="53" x="-284" y="-9"/>
+        <delta pt="54" x="-321" y="-11"/>
+        <delta pt="55" x="-341" y="-10"/>
+        <delta pt="56" x="-341" y="-1"/>
+        <delta pt="57" x="-342" y="10"/>
         <delta pt="58" x="0" y="0"/>
         <delta pt="59" x="-450" y="0"/>
         <delta pt="60" x="0" y="0"/>
@@ -60138,64 +60138,64 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-7" y="-4"/>
-        <delta pt="1" x="-7" y="-80"/>
-        <delta pt="2" x="-9" y="-18"/>
-        <delta pt="3" x="-9" y="-2"/>
-        <delta pt="4" x="11" y="0"/>
-        <delta pt="5" x="-1" y="0"/>
-        <delta pt="6" x="-57" y="0"/>
-        <delta pt="7" x="-32" y="0"/>
-        <delta pt="8" x="-27" y="3"/>
-        <delta pt="9" x="-15" y="0"/>
-        <delta pt="10" x="-7" y="1"/>
-        <delta pt="11" x="-7" y="-5"/>
-        <delta pt="12" x="-7" y="2"/>
-        <delta pt="13" x="-7" y="8"/>
-        <delta pt="14" x="12" y="20"/>
-        <delta pt="15" x="24" y="18"/>
-        <delta pt="16" x="32" y="20"/>
-        <delta pt="17" x="15" y="10"/>
-        <delta pt="18" x="-7" y="3"/>
-        <delta pt="19" x="-9" y="7"/>
-        <delta pt="20" x="-15" y="16"/>
-        <delta pt="21" x="-18" y="13"/>
-        <delta pt="22" x="-6" y="3"/>
-        <delta pt="23" x="37" y="5"/>
-        <delta pt="24" x="49" y="5"/>
-        <delta pt="25" x="46" y="5"/>
-        <delta pt="26" x="30" y="4"/>
-        <delta pt="27" x="-5" y="1"/>
-        <delta pt="28" x="-7" y="-1"/>
-        <delta pt="29" x="-10" y="-2"/>
-        <delta pt="30" x="19" y="0"/>
-        <delta pt="31" x="34" y="0"/>
-        <delta pt="32" x="0" y="0"/>
-        <delta pt="33" x="-26" y="22"/>
-        <delta pt="34" x="-28" y="44"/>
-        <delta pt="35" x="-22" y="52"/>
-        <delta pt="36" x="-7" y="27"/>
-        <delta pt="37" x="-7" y="4"/>
-        <delta pt="38" x="-7" y="-9"/>
-        <delta pt="39" x="-8" y="-27"/>
-        <delta pt="40" x="-7" y="11"/>
-        <delta pt="41" x="54" y="16"/>
-        <delta pt="42" x="36" y="26"/>
-        <delta pt="43" x="25" y="25"/>
-        <delta pt="44" x="19" y="25"/>
-        <delta pt="45" x="-6" y="24"/>
-        <delta pt="46" x="-6" y="5"/>
-        <delta pt="47" x="-6" y="-8"/>
-        <delta pt="48" x="7" y="-6"/>
-        <delta pt="49" x="19" y="-12"/>
-        <delta pt="50" x="18" y="-8"/>
-        <delta pt="51" x="6" y="-7"/>
-        <delta pt="52" x="-12" y="-7"/>
-        <delta pt="53" x="-9" y="-7"/>
-        <delta pt="54" x="-6" y="-6"/>
-        <delta pt="55" x="-8" y="-7"/>
-        <delta pt="56" x="-8" y="-8"/>
-        <delta pt="57" x="-7" y="-12"/>
+        <delta pt="0" x="0" y="-4"/>
+        <delta pt="1" x="0" y="-80"/>
+        <delta pt="2" x="-2" y="-18"/>
+        <delta pt="3" x="-2" y="-2"/>
+        <delta pt="4" x="18" y="0"/>
+        <delta pt="5" x="6" y="0"/>
+        <delta pt="6" x="-50" y="0"/>
+        <delta pt="7" x="-25" y="0"/>
+        <delta pt="8" x="-20" y="3"/>
+        <delta pt="9" x="-8" y="0"/>
+        <delta pt="10" x="0" y="1"/>
+        <delta pt="11" x="0" y="-5"/>
+        <delta pt="12" x="0" y="2"/>
+        <delta pt="13" x="0" y="8"/>
+        <delta pt="14" x="19" y="20"/>
+        <delta pt="15" x="31" y="18"/>
+        <delta pt="16" x="39" y="20"/>
+        <delta pt="17" x="22" y="10"/>
+        <delta pt="18" x="0" y="3"/>
+        <delta pt="19" x="-2" y="7"/>
+        <delta pt="20" x="-8" y="16"/>
+        <delta pt="21" x="-11" y="13"/>
+        <delta pt="22" x="1" y="3"/>
+        <delta pt="23" x="44" y="5"/>
+        <delta pt="24" x="56" y="5"/>
+        <delta pt="25" x="53" y="5"/>
+        <delta pt="26" x="37" y="4"/>
+        <delta pt="27" x="2" y="1"/>
+        <delta pt="28" x="0" y="-1"/>
+        <delta pt="29" x="-3" y="-2"/>
+        <delta pt="30" x="26" y="0"/>
+        <delta pt="31" x="41" y="0"/>
+        <delta pt="32" x="7" y="0"/>
+        <delta pt="33" x="-19" y="22"/>
+        <delta pt="34" x="-21" y="44"/>
+        <delta pt="35" x="-15" y="52"/>
+        <delta pt="36" x="0" y="27"/>
+        <delta pt="37" x="0" y="4"/>
+        <delta pt="38" x="0" y="-9"/>
+        <delta pt="39" x="-1" y="-27"/>
+        <delta pt="40" x="0" y="11"/>
+        <delta pt="41" x="61" y="16"/>
+        <delta pt="42" x="43" y="26"/>
+        <delta pt="43" x="32" y="25"/>
+        <delta pt="44" x="26" y="25"/>
+        <delta pt="45" x="1" y="24"/>
+        <delta pt="46" x="1" y="5"/>
+        <delta pt="47" x="1" y="-8"/>
+        <delta pt="48" x="14" y="-6"/>
+        <delta pt="49" x="26" y="-12"/>
+        <delta pt="50" x="25" y="-8"/>
+        <delta pt="51" x="13" y="-7"/>
+        <delta pt="52" x="-5" y="-7"/>
+        <delta pt="53" x="-2" y="-7"/>
+        <delta pt="54" x="1" y="-6"/>
+        <delta pt="55" x="-1" y="-7"/>
+        <delta pt="56" x="-1" y="-8"/>
+        <delta pt="57" x="0" y="-12"/>
         <delta pt="58" x="0" y="0"/>
         <delta pt="59" x="0" y="0"/>
         <delta pt="60" x="0" y="0"/>
@@ -60270,64 +60270,64 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="13" y="-6"/>
-        <delta pt="1" x="13" y="-94"/>
-        <delta pt="2" x="12" y="-19"/>
-        <delta pt="3" x="12" y="-1"/>
-        <delta pt="4" x="26" y="2"/>
-        <delta pt="5" x="6" y="-2"/>
-        <delta pt="6" x="-48" y="-2"/>
-        <delta pt="7" x="-21" y="-2"/>
-        <delta pt="8" x="-24" y="-1"/>
-        <delta pt="9" x="-20" y="-5"/>
-        <delta pt="10" x="-21" y="-5"/>
-        <delta pt="11" x="-28" y="-7"/>
-        <delta pt="12" x="-28" y="4"/>
-        <delta pt="13" x="-28" y="6"/>
-        <delta pt="14" x="-21" y="5"/>
-        <delta pt="15" x="-22" y="7"/>
-        <delta pt="16" x="-40" y="4"/>
-        <delta pt="17" x="-16" y="8"/>
-        <delta pt="18" x="2" y="5"/>
-        <delta pt="19" x="3" y="3"/>
-        <delta pt="20" x="7" y="4"/>
-        <delta pt="21" x="-4" y="0"/>
-        <delta pt="22" x="-5" y="-6"/>
-        <delta pt="23" x="12" y="-8"/>
-        <delta pt="24" x="17" y="-8"/>
-        <delta pt="25" x="15" y="-8"/>
-        <delta pt="26" x="-11" y="-10"/>
-        <delta pt="27" x="-23" y="-11"/>
-        <delta pt="28" x="-23" y="2"/>
-        <delta pt="29" x="-25" y="2"/>
-        <delta pt="30" x="-3" y="0"/>
-        <delta pt="31" x="12" y="0"/>
-        <delta pt="32" x="3" y="0"/>
-        <delta pt="33" x="0" y="9"/>
-        <delta pt="34" x="5" y="9"/>
-        <delta pt="35" x="6" y="9"/>
-        <delta pt="36" x="13" y="6"/>
-        <delta pt="37" x="2" y="0"/>
-        <delta pt="38" x="2" y="-19"/>
-        <delta pt="39" x="3" y="-15"/>
-        <delta pt="40" x="3" y="6"/>
-        <delta pt="41" x="22" y="6"/>
-        <delta pt="42" x="36" y="5"/>
-        <delta pt="43" x="31" y="1"/>
-        <delta pt="44" x="54" y="8"/>
-        <delta pt="45" x="29" y="15"/>
-        <delta pt="46" x="29" y="-1"/>
-        <delta pt="47" x="29" y="-11"/>
-        <delta pt="48" x="44" y="-14"/>
-        <delta pt="49" x="37" y="-4"/>
-        <delta pt="50" x="48" y="-3"/>
-        <delta pt="51" x="40" y="2"/>
-        <delta pt="52" x="26" y="2"/>
-        <delta pt="53" x="25" y="2"/>
-        <delta pt="54" x="18" y="2"/>
-        <delta pt="55" x="3" y="0"/>
-        <delta pt="56" x="3" y="-2"/>
-        <delta pt="57" x="2" y="-6"/>
+        <delta pt="0" x="23" y="-6"/>
+        <delta pt="1" x="23" y="-94"/>
+        <delta pt="2" x="22" y="-19"/>
+        <delta pt="3" x="22" y="-1"/>
+        <delta pt="4" x="36" y="2"/>
+        <delta pt="5" x="16" y="-2"/>
+        <delta pt="6" x="-38" y="-2"/>
+        <delta pt="7" x="-11" y="-2"/>
+        <delta pt="8" x="-14" y="-1"/>
+        <delta pt="9" x="-10" y="-5"/>
+        <delta pt="10" x="-11" y="-5"/>
+        <delta pt="11" x="-18" y="-7"/>
+        <delta pt="12" x="-18" y="4"/>
+        <delta pt="13" x="-18" y="6"/>
+        <delta pt="14" x="-11" y="5"/>
+        <delta pt="15" x="-12" y="7"/>
+        <delta pt="16" x="-30" y="4"/>
+        <delta pt="17" x="-6" y="8"/>
+        <delta pt="18" x="12" y="5"/>
+        <delta pt="19" x="13" y="3"/>
+        <delta pt="20" x="17" y="4"/>
+        <delta pt="21" x="6" y="0"/>
+        <delta pt="22" x="5" y="-6"/>
+        <delta pt="23" x="22" y="-8"/>
+        <delta pt="24" x="27" y="-8"/>
+        <delta pt="25" x="25" y="-8"/>
+        <delta pt="26" x="-1" y="-10"/>
+        <delta pt="27" x="-13" y="-11"/>
+        <delta pt="28" x="-13" y="2"/>
+        <delta pt="29" x="-15" y="2"/>
+        <delta pt="30" x="7" y="0"/>
+        <delta pt="31" x="22" y="0"/>
+        <delta pt="32" x="13" y="0"/>
+        <delta pt="33" x="10" y="9"/>
+        <delta pt="34" x="15" y="9"/>
+        <delta pt="35" x="16" y="9"/>
+        <delta pt="36" x="23" y="6"/>
+        <delta pt="37" x="12" y="0"/>
+        <delta pt="38" x="12" y="-19"/>
+        <delta pt="39" x="13" y="-15"/>
+        <delta pt="40" x="13" y="6"/>
+        <delta pt="41" x="32" y="6"/>
+        <delta pt="42" x="46" y="5"/>
+        <delta pt="43" x="41" y="1"/>
+        <delta pt="44" x="64" y="8"/>
+        <delta pt="45" x="39" y="15"/>
+        <delta pt="46" x="39" y="-1"/>
+        <delta pt="47" x="39" y="-11"/>
+        <delta pt="48" x="54" y="-14"/>
+        <delta pt="49" x="47" y="-4"/>
+        <delta pt="50" x="58" y="-3"/>
+        <delta pt="51" x="50" y="2"/>
+        <delta pt="52" x="36" y="2"/>
+        <delta pt="53" x="35" y="2"/>
+        <delta pt="54" x="28" y="2"/>
+        <delta pt="55" x="13" y="0"/>
+        <delta pt="56" x="13" y="-2"/>
+        <delta pt="57" x="12" y="-6"/>
         <delta pt="58" x="0" y="0"/>
         <delta pt="59" x="0" y="0"/>
         <delta pt="60" x="0" y="0"/>
@@ -60336,64 +60336,64 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-23" y="22"/>
-        <delta pt="1" x="-23" y="-39"/>
-        <delta pt="2" x="-24" y="-24"/>
-        <delta pt="3" x="-24" y="-2"/>
-        <delta pt="4" x="-8" y="0"/>
-        <delta pt="5" x="-1" y="-2"/>
-        <delta pt="6" x="-39" y="-2"/>
-        <delta pt="7" x="-38" y="-2"/>
-        <delta pt="8" x="-13" y="-1"/>
-        <delta pt="9" x="-4" y="-7"/>
-        <delta pt="10" x="-5" y="-7"/>
-        <delta pt="11" x="-13" y="-6"/>
-        <delta pt="12" x="-13" y="1"/>
-        <delta pt="13" x="-13" y="6"/>
-        <delta pt="14" x="6" y="15"/>
-        <delta pt="15" x="10" y="13"/>
-        <delta pt="16" x="14" y="14"/>
-        <delta pt="17" x="33" y="16"/>
-        <delta pt="18" x="101" y="16"/>
-        <delta pt="19" x="95" y="26"/>
-        <delta pt="20" x="68" y="46"/>
-        <delta pt="21" x="58" y="48"/>
-        <delta pt="22" x="54" y="46"/>
-        <delta pt="23" x="49" y="48"/>
-        <delta pt="24" x="39" y="48"/>
-        <delta pt="25" x="35" y="48"/>
-        <delta pt="26" x="35" y="46"/>
-        <delta pt="27" x="7" y="43"/>
-        <delta pt="28" x="0" y="-4"/>
-        <delta pt="29" x="-4" y="-4"/>
-        <delta pt="30" x="29" y="0"/>
-        <delta pt="31" x="47" y="0"/>
-        <delta pt="32" x="5" y="0"/>
-        <delta pt="33" x="-17" y="11"/>
-        <delta pt="34" x="-24" y="21"/>
-        <delta pt="35" x="-31" y="29"/>
-        <delta pt="36" x="-23" y="33"/>
-        <delta pt="37" x="90" y="1"/>
-        <delta pt="38" x="90" y="-8"/>
-        <delta pt="39" x="89" y="-27"/>
-        <delta pt="40" x="89" y="20"/>
-        <delta pt="41" x="71" y="22"/>
-        <delta pt="42" x="-54" y="19"/>
-        <delta pt="43" x="-86" y="13"/>
-        <delta pt="44" x="-110" y="12"/>
-        <delta pt="45" x="-143" y="8"/>
-        <delta pt="46" x="-143" y="-4"/>
-        <delta pt="47" x="-143" y="-19"/>
-        <delta pt="48" x="-117" y="-29"/>
-        <delta pt="49" x="-84" y="-36"/>
-        <delta pt="50" x="-63" y="-36"/>
-        <delta pt="51" x="-13" y="-36"/>
-        <delta pt="52" x="14" y="-36"/>
-        <delta pt="53" x="25" y="-36"/>
-        <delta pt="54" x="67" y="-34"/>
-        <delta pt="55" x="89" y="-34"/>
-        <delta pt="56" x="89" y="-43"/>
-        <delta pt="57" x="90" y="-38"/>
+        <delta pt="0" x="-5" y="22"/>
+        <delta pt="1" x="-5" y="-39"/>
+        <delta pt="2" x="-6" y="-24"/>
+        <delta pt="3" x="-6" y="-2"/>
+        <delta pt="4" x="10" y="0"/>
+        <delta pt="5" x="17" y="-2"/>
+        <delta pt="6" x="-21" y="-2"/>
+        <delta pt="7" x="-20" y="-2"/>
+        <delta pt="8" x="5" y="-1"/>
+        <delta pt="9" x="14" y="-7"/>
+        <delta pt="10" x="13" y="-7"/>
+        <delta pt="11" x="5" y="-6"/>
+        <delta pt="12" x="5" y="1"/>
+        <delta pt="13" x="5" y="6"/>
+        <delta pt="14" x="24" y="15"/>
+        <delta pt="15" x="28" y="13"/>
+        <delta pt="16" x="32" y="14"/>
+        <delta pt="17" x="51" y="16"/>
+        <delta pt="18" x="119" y="16"/>
+        <delta pt="19" x="113" y="26"/>
+        <delta pt="20" x="86" y="46"/>
+        <delta pt="21" x="76" y="48"/>
+        <delta pt="22" x="72" y="46"/>
+        <delta pt="23" x="67" y="48"/>
+        <delta pt="24" x="57" y="48"/>
+        <delta pt="25" x="53" y="48"/>
+        <delta pt="26" x="53" y="46"/>
+        <delta pt="27" x="25" y="43"/>
+        <delta pt="28" x="18" y="-4"/>
+        <delta pt="29" x="14" y="-4"/>
+        <delta pt="30" x="47" y="0"/>
+        <delta pt="31" x="65" y="0"/>
+        <delta pt="32" x="23" y="0"/>
+        <delta pt="33" x="1" y="11"/>
+        <delta pt="34" x="-6" y="21"/>
+        <delta pt="35" x="-13" y="29"/>
+        <delta pt="36" x="-5" y="33"/>
+        <delta pt="37" x="108" y="1"/>
+        <delta pt="38" x="108" y="-8"/>
+        <delta pt="39" x="107" y="-27"/>
+        <delta pt="40" x="107" y="20"/>
+        <delta pt="41" x="89" y="22"/>
+        <delta pt="42" x="-36" y="19"/>
+        <delta pt="43" x="-68" y="13"/>
+        <delta pt="44" x="-92" y="12"/>
+        <delta pt="45" x="-125" y="8"/>
+        <delta pt="46" x="-125" y="-4"/>
+        <delta pt="47" x="-125" y="-19"/>
+        <delta pt="48" x="-99" y="-29"/>
+        <delta pt="49" x="-66" y="-36"/>
+        <delta pt="50" x="-45" y="-36"/>
+        <delta pt="51" x="5" y="-36"/>
+        <delta pt="52" x="32" y="-36"/>
+        <delta pt="53" x="43" y="-36"/>
+        <delta pt="54" x="85" y="-34"/>
+        <delta pt="55" x="107" y="-34"/>
+        <delta pt="56" x="107" y="-43"/>
+        <delta pt="57" x="108" y="-38"/>
         <delta pt="58" x="0" y="0"/>
         <delta pt="59" x="0" y="0"/>
         <delta pt="60" x="0" y="0"/>
@@ -60948,7 +60948,7 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-90" y="0"/>
+        <delta pt="1" x="-119" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -60957,7 +60957,7 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="6" y="0"/>
+        <delta pt="1" x="-1" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -60966,7 +60966,7 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-2" y="0"/>
+        <delta pt="1" x="-7" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="314" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -60975,9 +60975,19 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-36" y="0"/>
+        <delta pt="1" x="-50" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="-450" y="0"/>
+        <delta pt="4" x="0" y="0"/>
+        <delta pt="5" x="0" y="0"/>
+      </tuple>
+      <tuple>
+        <coord axis="wght" value="-1.0"/>
+        <coord axis="wdth" value="-1.0"/>
+        <delta pt="0" x="0" y="0"/>
+        <delta pt="1" x="7" y="0"/>
+        <delta pt="2" x="0" y="0"/>
+        <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
         <delta pt="5" x="0" y="0"/>
       </tuple>
@@ -60995,7 +61005,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-4" y="0"/>
+        <delta pt="1" x="6" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61005,7 +61015,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="52" y="0"/>
+        <delta pt="1" x="70" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61016,7 +61026,7 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-53" y="0"/>
+        <delta pt="1" x="-82" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61025,7 +61035,7 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="15" y="0"/>
+        <delta pt="1" x="8" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61034,7 +61044,7 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="24" y="0"/>
+        <delta pt="1" x="19" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="314" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61043,7 +61053,7 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-23" y="0"/>
+        <delta pt="1" x="-37" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="-450" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61053,7 +61063,7 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="12" y="0"/>
+        <delta pt="1" x="19" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61073,7 +61083,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-22" y="0"/>
+        <delta pt="1" x="-12" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61083,7 +61093,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="32" y="0"/>
+        <delta pt="1" x="50" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61094,7 +61104,7 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-40" y="0"/>
+        <delta pt="1" x="-69" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61103,7 +61113,7 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="13" y="0"/>
+        <delta pt="1" x="6" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61112,7 +61122,7 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="32" y="0"/>
+        <delta pt="1" x="27" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="314" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61121,7 +61131,7 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-13" y="0"/>
+        <delta pt="1" x="-27" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="-450" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61131,7 +61141,7 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-4" y="0"/>
+        <delta pt="1" x="3" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61151,7 +61161,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-11" y="0"/>
+        <delta pt="1" x="-1" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61161,7 +61171,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="43" y="0"/>
+        <delta pt="1" x="61" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61378,7 +61388,7 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-47" y="0"/>
+        <delta pt="1" x="-76" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61387,7 +61397,7 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-20" y="0"/>
+        <delta pt="1" x="-27" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61396,7 +61406,7 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="21" y="0"/>
+        <delta pt="1" x="16" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="314" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61405,7 +61415,7 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-28" y="0"/>
+        <delta pt="1" x="-42" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="-450" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61415,7 +61425,7 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="10" y="0"/>
+        <delta pt="1" x="17" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -61433,19 +61443,9 @@
       </tuple>
       <tuple>
         <coord axis="wght" value="1.0"/>
-        <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-10" y="0"/>
-        <delta pt="2" x="0" y="0"/>
-        <delta pt="3" x="0" y="0"/>
-        <delta pt="4" x="0" y="0"/>
-        <delta pt="5" x="0" y="0"/>
-      </tuple>
-      <tuple>
-        <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="50" y="0"/>
+        <delta pt="1" x="68" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62190,7 +62190,7 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="43" y="0"/>
+        <delta pt="1" x="14" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62199,7 +62199,7 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="27" y="0"/>
+        <delta pt="1" x="20" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62208,7 +62208,7 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="88" y="0"/>
+        <delta pt="1" x="83" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="314" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62217,7 +62217,7 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="28" y="0"/>
+        <delta pt="1" x="14" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="-450" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62227,7 +62227,7 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-24" y="0"/>
+        <delta pt="1" x="-17" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62247,7 +62247,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-75" y="0"/>
+        <delta pt="1" x="-65" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62257,7 +62257,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-10" y="0"/>
+        <delta pt="1" x="8" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62268,7 +62268,7 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-38" y="0"/>
+        <delta pt="1" x="-67" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62277,7 +62277,7 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="12" y="0"/>
+        <delta pt="1" x="5" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62286,7 +62286,7 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="27" y="0"/>
+        <delta pt="1" x="22" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="314" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62295,7 +62295,7 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-34" y="0"/>
+        <delta pt="1" x="-48" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="-450" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62305,7 +62305,7 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="19" y="0"/>
+        <delta pt="1" x="26" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62325,7 +62325,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-38" y="0"/>
+        <delta pt="1" x="-28" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62335,7 +62335,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="38" y="0"/>
+        <delta pt="1" x="56" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -62959,86 +62959,86 @@
     <glyphVariations glyph="aogonek">
       <tuple>
         <coord axis="wght" value="1.0"/>
-        <delta pt="0" x="-162" y="29"/>
-        <delta pt="1" x="-162" y="-43"/>
-        <delta pt="2" x="-161" y="-35"/>
-        <delta pt="3" x="-161" y="-69"/>
-        <delta pt="4" x="-132" y="-67"/>
-        <delta pt="5" x="34" y="-45"/>
-        <delta pt="6" x="92" y="-33"/>
-        <delta pt="7" x="136" y="-28"/>
-        <delta pt="8" x="197" y="28"/>
-        <delta pt="9" x="197" y="60"/>
-        <delta pt="10" x="197" y="93"/>
-        <delta pt="11" x="146" y="125"/>
-        <delta pt="12" x="101" y="131"/>
-        <delta pt="13" x="62" y="135"/>
-        <delta pt="14" x="-25" y="145"/>
-        <delta pt="15" x="-70" y="145"/>
-        <delta pt="16" x="-87" y="145"/>
-        <delta pt="17" x="-136" y="144"/>
-        <delta pt="18" x="-161" y="142"/>
-        <delta pt="19" x="-161" y="159"/>
-        <delta pt="20" x="-162" y="112"/>
-        <delta pt="21" x="95" y="1"/>
-        <delta pt="22" x="98" y="18"/>
-        <delta pt="23" x="99" y="50"/>
-        <delta pt="24" x="99" y="60"/>
-        <delta pt="25" x="99" y="58"/>
-        <delta pt="26" x="107" y="45"/>
-        <delta pt="27" x="106" y="48"/>
-        <delta pt="28" x="109" y="48"/>
-        <delta pt="29" x="91" y="46"/>
-        <delta pt="30" x="81" y="46"/>
-        <delta pt="31" x="64" y="-83"/>
-        <delta pt="32" x="28" y="-84"/>
-        <delta pt="33" x="6" y="-68"/>
-        <delta pt="34" x="-3" y="-60"/>
-        <delta pt="35" x="-11" y="-50"/>
-        <delta pt="36" x="-25" y="-28"/>
-        <delta pt="37" x="-25" y="-21"/>
-        <delta pt="38" x="-25" y="-2"/>
-        <delta pt="39" x="-26" y="-8"/>
-        <delta pt="40" x="-24" y="0"/>
-        <delta pt="41" x="-19" y="0"/>
-        <delta pt="42" x="-3" y="-1"/>
-        <delta pt="43" x="4" y="-1"/>
-        <delta pt="44" x="-5" y="0"/>
-        <delta pt="45" x="-54" y="0"/>
-        <delta pt="46" x="-66" y="2"/>
-        <delta pt="47" x="-88" y="8"/>
-        <delta pt="48" x="-85" y="12"/>
-        <delta pt="49" x="-85" y="2"/>
-        <delta pt="50" x="-85" y="-1"/>
-        <delta pt="51" x="-113" y="-15"/>
-        <delta pt="52" x="-95" y="-12"/>
-        <delta pt="53" x="-80" y="-8"/>
-        <delta pt="54" x="-103" y="-27"/>
-        <delta pt="55" x="-197" y="-35"/>
-        <delta pt="56" x="-190" y="-95"/>
-        <delta pt="57" x="-150" y="-163"/>
-        <delta pt="58" x="-124" y="-179"/>
-        <delta pt="59" x="-106" y="-188"/>
-        <delta pt="60" x="-84" y="-196"/>
-        <delta pt="61" x="-66" y="-196"/>
-        <delta pt="62" x="-93" y="-196"/>
-        <delta pt="63" x="-121" y="-194"/>
-        <delta pt="64" x="-105" y="-193"/>
-        <delta pt="65" x="-82" y="12"/>
-        <delta pt="66" x="-72" y="11"/>
-        <delta pt="67" x="-97" y="6"/>
-        <delta pt="68" x="-104" y="6"/>
-        <delta pt="69" x="8" y="6"/>
-        <delta pt="70" x="81" y="-20"/>
-        <delta pt="71" x="114" y="-47"/>
-        <delta pt="72" x="140" y="-69"/>
-        <delta pt="73" x="146" y="-111"/>
-        <delta pt="74" x="146" y="-99"/>
-        <delta pt="75" x="146" y="-52"/>
-        <delta pt="76" x="149" y="35"/>
-        <delta pt="77" x="149" y="2"/>
-        <delta pt="78" x="138" y="0"/>
-        <delta pt="79" x="103" y="0"/>
+        <delta pt="0" x="-191" y="29"/>
+        <delta pt="1" x="-191" y="-43"/>
+        <delta pt="2" x="-190" y="-35"/>
+        <delta pt="3" x="-190" y="-69"/>
+        <delta pt="4" x="-161" y="-67"/>
+        <delta pt="5" x="5" y="-45"/>
+        <delta pt="6" x="63" y="-33"/>
+        <delta pt="7" x="107" y="-28"/>
+        <delta pt="8" x="168" y="28"/>
+        <delta pt="9" x="168" y="60"/>
+        <delta pt="10" x="168" y="93"/>
+        <delta pt="11" x="117" y="125"/>
+        <delta pt="12" x="72" y="131"/>
+        <delta pt="13" x="33" y="135"/>
+        <delta pt="14" x="-54" y="145"/>
+        <delta pt="15" x="-99" y="145"/>
+        <delta pt="16" x="-116" y="145"/>
+        <delta pt="17" x="-165" y="144"/>
+        <delta pt="18" x="-190" y="142"/>
+        <delta pt="19" x="-190" y="159"/>
+        <delta pt="20" x="-191" y="112"/>
+        <delta pt="21" x="66" y="1"/>
+        <delta pt="22" x="69" y="18"/>
+        <delta pt="23" x="70" y="50"/>
+        <delta pt="24" x="70" y="60"/>
+        <delta pt="25" x="70" y="58"/>
+        <delta pt="26" x="78" y="45"/>
+        <delta pt="27" x="77" y="48"/>
+        <delta pt="28" x="80" y="48"/>
+        <delta pt="29" x="62" y="46"/>
+        <delta pt="30" x="52" y="46"/>
+        <delta pt="31" x="35" y="-83"/>
+        <delta pt="32" x="-1" y="-84"/>
+        <delta pt="33" x="-23" y="-68"/>
+        <delta pt="34" x="-32" y="-60"/>
+        <delta pt="35" x="-40" y="-50"/>
+        <delta pt="36" x="-54" y="-28"/>
+        <delta pt="37" x="-54" y="-21"/>
+        <delta pt="38" x="-54" y="-2"/>
+        <delta pt="39" x="-55" y="-8"/>
+        <delta pt="40" x="-53" y="0"/>
+        <delta pt="41" x="-48" y="0"/>
+        <delta pt="42" x="-32" y="-1"/>
+        <delta pt="43" x="-25" y="-1"/>
+        <delta pt="44" x="-34" y="0"/>
+        <delta pt="45" x="-83" y="0"/>
+        <delta pt="46" x="-95" y="2"/>
+        <delta pt="47" x="-117" y="8"/>
+        <delta pt="48" x="-114" y="12"/>
+        <delta pt="49" x="-114" y="2"/>
+        <delta pt="50" x="-114" y="-1"/>
+        <delta pt="51" x="-142" y="-15"/>
+        <delta pt="52" x="-124" y="-12"/>
+        <delta pt="53" x="-109" y="-8"/>
+        <delta pt="54" x="-132" y="-27"/>
+        <delta pt="55" x="-226" y="-35"/>
+        <delta pt="56" x="-219" y="-95"/>
+        <delta pt="57" x="-179" y="-163"/>
+        <delta pt="58" x="-153" y="-179"/>
+        <delta pt="59" x="-135" y="-188"/>
+        <delta pt="60" x="-113" y="-196"/>
+        <delta pt="61" x="-95" y="-196"/>
+        <delta pt="62" x="-122" y="-196"/>
+        <delta pt="63" x="-150" y="-194"/>
+        <delta pt="64" x="-134" y="-193"/>
+        <delta pt="65" x="-111" y="12"/>
+        <delta pt="66" x="-101" y="11"/>
+        <delta pt="67" x="-126" y="6"/>
+        <delta pt="68" x="-133" y="6"/>
+        <delta pt="69" x="-21" y="6"/>
+        <delta pt="70" x="52" y="-20"/>
+        <delta pt="71" x="85" y="-47"/>
+        <delta pt="72" x="111" y="-69"/>
+        <delta pt="73" x="117" y="-111"/>
+        <delta pt="74" x="117" y="-99"/>
+        <delta pt="75" x="117" y="-52"/>
+        <delta pt="76" x="120" y="35"/>
+        <delta pt="77" x="120" y="2"/>
+        <delta pt="78" x="109" y="0"/>
+        <delta pt="79" x="74" y="0"/>
         <delta pt="80" x="0" y="0"/>
         <delta pt="81" x="0" y="0"/>
         <delta pt="82" x="0" y="0"/>
@@ -63046,86 +63046,86 @@
       </tuple>
       <tuple>
         <coord axis="wght" value="-1.0"/>
-        <delta pt="0" x="57" y="-25"/>
-        <delta pt="1" x="57" y="-39"/>
-        <delta pt="2" x="58" y="23"/>
-        <delta pt="3" x="58" y="28"/>
-        <delta pt="4" x="15" y="24"/>
-        <delta pt="5" x="-17" y="17"/>
-        <delta pt="6" x="-16" y="17"/>
-        <delta pt="7" x="-50" y="3"/>
-        <delta pt="8" x="-51" y="-16"/>
-        <delta pt="9" x="-51" y="-17"/>
-        <delta pt="10" x="-51" y="-28"/>
-        <delta pt="11" x="-40" y="-45"/>
-        <delta pt="12" x="-17" y="-55"/>
-        <delta pt="13" x="-19" y="-55"/>
-        <delta pt="14" x="2" y="-54"/>
-        <delta pt="15" x="28" y="-54"/>
-        <delta pt="16" x="26" y="-54"/>
-        <delta pt="17" x="43" y="-52"/>
-        <delta pt="18" x="57" y="-50"/>
-        <delta pt="19" x="57" y="-39"/>
-        <delta pt="20" x="57" y="-8"/>
-        <delta pt="21" x="13" y="6"/>
-        <delta pt="22" x="11" y="2"/>
-        <delta pt="23" x="9" y="-8"/>
-        <delta pt="24" x="9" y="-17"/>
-        <delta pt="25" x="9" y="-33"/>
-        <delta pt="26" x="21" y="-62"/>
-        <delta pt="27" x="38" y="-71"/>
-        <delta pt="28" x="44" y="-71"/>
-        <delta pt="29" x="40" y="-61"/>
-        <delta pt="30" x="30" y="-61"/>
-        <delta pt="31" x="54" y="1"/>
-        <delta pt="32" x="55" y="0"/>
-        <delta pt="33" x="59" y="0"/>
-        <delta pt="34" x="63" y="0"/>
-        <delta pt="35" x="69" y="1"/>
-        <delta pt="36" x="72" y="6"/>
-        <delta pt="37" x="72" y="-1"/>
-        <delta pt="38" x="72" y="1"/>
-        <delta pt="39" x="74" y="5"/>
-        <delta pt="40" x="76" y="7"/>
-        <delta pt="41" x="59" y="6"/>
-        <delta pt="42" x="27" y="3"/>
-        <delta pt="43" x="13" y="4"/>
-        <delta pt="44" x="15" y="3"/>
-        <delta pt="45" x="14" y="-1"/>
-        <delta pt="46" x="15" y="0"/>
-        <delta pt="47" x="12" y="3"/>
-        <delta pt="48" x="30" y="-2"/>
-        <delta pt="49" x="30" y="-14"/>
-        <delta pt="50" x="30" y="-23"/>
-        <delta pt="51" x="24" y="-32"/>
-        <delta pt="52" x="32" y="-31"/>
-        <delta pt="53" x="39" y="-30"/>
-        <delta pt="54" x="-11" y="-39"/>
-        <delta pt="55" x="58" y="-31"/>
-        <delta pt="56" x="57" y="-4"/>
-        <delta pt="57" x="51" y="26"/>
-        <delta pt="58" x="43" y="39"/>
-        <delta pt="59" x="45" y="44"/>
-        <delta pt="60" x="38" y="57"/>
-        <delta pt="61" x="30" y="57"/>
-        <delta pt="62" x="24" y="57"/>
-        <delta pt="63" x="12" y="58"/>
-        <delta pt="64" x="27" y="59"/>
-        <delta pt="65" x="19" y="-6"/>
-        <delta pt="66" x="19" y="-6"/>
-        <delta pt="67" x="-2" y="-9"/>
-        <delta pt="68" x="-14" y="-9"/>
-        <delta pt="69" x="-16" y="-9"/>
-        <delta pt="70" x="-22" y="-8"/>
-        <delta pt="71" x="-24" y="-3"/>
-        <delta pt="72" x="-23" y="-2"/>
-        <delta pt="73" x="-20" y="-2"/>
-        <delta pt="74" x="-20" y="6"/>
-        <delta pt="75" x="-20" y="85"/>
-        <delta pt="76" x="-18" y="21"/>
-        <delta pt="77" x="-18" y="1"/>
-        <delta pt="78" x="-27" y="1"/>
-        <delta pt="79" x="-11" y="4"/>
+        <delta pt="0" x="50" y="-25"/>
+        <delta pt="1" x="50" y="-39"/>
+        <delta pt="2" x="51" y="23"/>
+        <delta pt="3" x="51" y="28"/>
+        <delta pt="4" x="8" y="24"/>
+        <delta pt="5" x="-24" y="17"/>
+        <delta pt="6" x="-23" y="17"/>
+        <delta pt="7" x="-57" y="3"/>
+        <delta pt="8" x="-58" y="-16"/>
+        <delta pt="9" x="-58" y="-17"/>
+        <delta pt="10" x="-58" y="-28"/>
+        <delta pt="11" x="-47" y="-45"/>
+        <delta pt="12" x="-24" y="-55"/>
+        <delta pt="13" x="-26" y="-55"/>
+        <delta pt="14" x="-5" y="-54"/>
+        <delta pt="15" x="21" y="-54"/>
+        <delta pt="16" x="19" y="-54"/>
+        <delta pt="17" x="36" y="-52"/>
+        <delta pt="18" x="50" y="-50"/>
+        <delta pt="19" x="50" y="-39"/>
+        <delta pt="20" x="50" y="-8"/>
+        <delta pt="21" x="6" y="6"/>
+        <delta pt="22" x="4" y="2"/>
+        <delta pt="23" x="2" y="-8"/>
+        <delta pt="24" x="2" y="-17"/>
+        <delta pt="25" x="2" y="-33"/>
+        <delta pt="26" x="14" y="-62"/>
+        <delta pt="27" x="31" y="-71"/>
+        <delta pt="28" x="37" y="-71"/>
+        <delta pt="29" x="33" y="-61"/>
+        <delta pt="30" x="23" y="-61"/>
+        <delta pt="31" x="47" y="1"/>
+        <delta pt="32" x="48" y="0"/>
+        <delta pt="33" x="52" y="0"/>
+        <delta pt="34" x="56" y="0"/>
+        <delta pt="35" x="62" y="1"/>
+        <delta pt="36" x="65" y="6"/>
+        <delta pt="37" x="65" y="-1"/>
+        <delta pt="38" x="65" y="1"/>
+        <delta pt="39" x="67" y="5"/>
+        <delta pt="40" x="69" y="7"/>
+        <delta pt="41" x="52" y="6"/>
+        <delta pt="42" x="20" y="3"/>
+        <delta pt="43" x="6" y="4"/>
+        <delta pt="44" x="8" y="3"/>
+        <delta pt="45" x="7" y="-1"/>
+        <delta pt="46" x="8" y="0"/>
+        <delta pt="47" x="5" y="3"/>
+        <delta pt="48" x="23" y="-2"/>
+        <delta pt="49" x="23" y="-14"/>
+        <delta pt="50" x="23" y="-23"/>
+        <delta pt="51" x="17" y="-32"/>
+        <delta pt="52" x="25" y="-31"/>
+        <delta pt="53" x="32" y="-30"/>
+        <delta pt="54" x="-18" y="-39"/>
+        <delta pt="55" x="51" y="-31"/>
+        <delta pt="56" x="50" y="-4"/>
+        <delta pt="57" x="44" y="26"/>
+        <delta pt="58" x="36" y="39"/>
+        <delta pt="59" x="38" y="44"/>
+        <delta pt="60" x="31" y="57"/>
+        <delta pt="61" x="23" y="57"/>
+        <delta pt="62" x="17" y="57"/>
+        <delta pt="63" x="5" y="58"/>
+        <delta pt="64" x="20" y="59"/>
+        <delta pt="65" x="12" y="-6"/>
+        <delta pt="66" x="12" y="-6"/>
+        <delta pt="67" x="-9" y="-9"/>
+        <delta pt="68" x="-21" y="-9"/>
+        <delta pt="69" x="-23" y="-9"/>
+        <delta pt="70" x="-29" y="-8"/>
+        <delta pt="71" x="-31" y="-3"/>
+        <delta pt="72" x="-30" y="-2"/>
+        <delta pt="73" x="-27" y="-2"/>
+        <delta pt="74" x="-27" y="6"/>
+        <delta pt="75" x="-27" y="85"/>
+        <delta pt="76" x="-25" y="21"/>
+        <delta pt="77" x="-25" y="1"/>
+        <delta pt="78" x="-34" y="1"/>
+        <delta pt="79" x="-18" y="4"/>
         <delta pt="80" x="0" y="0"/>
         <delta pt="81" x="0" y="0"/>
         <delta pt="82" x="0" y="0"/>
@@ -63133,86 +63133,86 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="225" y="11"/>
-        <delta pt="1" x="225" y="0"/>
-        <delta pt="2" x="225" y="2"/>
-        <delta pt="3" x="225" y="-2"/>
-        <delta pt="4" x="202" y="-2"/>
-        <delta pt="5" x="142" y="1"/>
-        <delta pt="6" x="123" y="4"/>
-        <delta pt="7" x="89" y="1"/>
-        <delta pt="8" x="81" y="1"/>
-        <delta pt="9" x="81" y="5"/>
-        <delta pt="10" x="81" y="6"/>
-        <delta pt="11" x="98" y="7"/>
-        <delta pt="12" x="123" y="6"/>
-        <delta pt="13" x="130" y="8"/>
-        <delta pt="14" x="161" y="11"/>
-        <delta pt="15" x="189" y="11"/>
-        <delta pt="16" x="194" y="11"/>
-        <delta pt="17" x="209" y="12"/>
-        <delta pt="18" x="225" y="13"/>
-        <delta pt="19" x="225" y="8"/>
-        <delta pt="20" x="225" y="7"/>
-        <delta pt="21" x="224" y="1"/>
-        <delta pt="22" x="222" y="0"/>
-        <delta pt="23" x="221" y="2"/>
-        <delta pt="24" x="221" y="2"/>
-        <delta pt="25" x="221" y="4"/>
-        <delta pt="26" x="222" y="8"/>
-        <delta pt="27" x="222" y="11"/>
-        <delta pt="28" x="226" y="10"/>
-        <delta pt="29" x="252" y="10"/>
-        <delta pt="30" x="264" y="10"/>
-        <delta pt="31" x="253" y="3"/>
-        <delta pt="32" x="248" y="2"/>
-        <delta pt="33" x="227" y="-1"/>
-        <delta pt="34" x="218" y="3"/>
-        <delta pt="35" x="217" y="0"/>
-        <delta pt="36" x="208" y="-3"/>
-        <delta pt="37" x="208" y="-1"/>
-        <delta pt="38" x="208" y="-2"/>
-        <delta pt="39" x="208" y="-2"/>
-        <delta pt="40" x="210" y="1"/>
-        <delta pt="41" x="204" y="1"/>
-        <delta pt="42" x="195" y="-1"/>
-        <delta pt="43" x="191" y="-1"/>
-        <delta pt="44" x="153" y="-2"/>
-        <delta pt="45" x="110" y="-2"/>
-        <delta pt="46" x="99" y="-3"/>
-        <delta pt="47" x="76" y="0"/>
-        <delta pt="48" x="60" y="3"/>
-        <delta pt="49" x="60" y="1"/>
-        <delta pt="50" x="60" y="4"/>
-        <delta pt="51" x="82" y="11"/>
-        <delta pt="52" x="112" y="10"/>
-        <delta pt="53" x="139" y="11"/>
-        <delta pt="54" x="204" y="8"/>
-        <delta pt="55" x="224" y="6"/>
-        <delta pt="56" x="222" y="1"/>
-        <delta pt="57" x="202" y="-5"/>
-        <delta pt="58" x="186" y="-5"/>
-        <delta pt="59" x="177" y="-8"/>
-        <delta pt="60" x="159" y="-9"/>
-        <delta pt="61" x="144" y="-9"/>
-        <delta pt="62" x="120" y="-9"/>
-        <delta pt="63" x="95" y="-9"/>
-        <delta pt="64" x="89" y="-10"/>
-        <delta pt="65" x="92" y="0"/>
-        <delta pt="66" x="98" y="0"/>
-        <delta pt="67" x="123" y="2"/>
-        <delta pt="68" x="143" y="2"/>
-        <delta pt="69" x="169" y="2"/>
-        <delta pt="70" x="203" y="3"/>
-        <delta pt="71" x="215" y="6"/>
-        <delta pt="72" x="227" y="8"/>
-        <delta pt="73" x="245" y="-4"/>
-        <delta pt="74" x="245" y="-5"/>
-        <delta pt="75" x="245" y="-3"/>
-        <delta pt="76" x="244" y="-4"/>
-        <delta pt="77" x="244" y="1"/>
-        <delta pt="78" x="245" y="1"/>
-        <delta pt="79" x="231" y="1"/>
+        <delta pt="0" x="220" y="11"/>
+        <delta pt="1" x="220" y="0"/>
+        <delta pt="2" x="220" y="2"/>
+        <delta pt="3" x="220" y="-2"/>
+        <delta pt="4" x="197" y="-2"/>
+        <delta pt="5" x="137" y="1"/>
+        <delta pt="6" x="118" y="4"/>
+        <delta pt="7" x="84" y="1"/>
+        <delta pt="8" x="76" y="1"/>
+        <delta pt="9" x="76" y="5"/>
+        <delta pt="10" x="76" y="6"/>
+        <delta pt="11" x="93" y="7"/>
+        <delta pt="12" x="118" y="6"/>
+        <delta pt="13" x="125" y="8"/>
+        <delta pt="14" x="156" y="11"/>
+        <delta pt="15" x="184" y="11"/>
+        <delta pt="16" x="189" y="11"/>
+        <delta pt="17" x="204" y="12"/>
+        <delta pt="18" x="220" y="13"/>
+        <delta pt="19" x="220" y="8"/>
+        <delta pt="20" x="220" y="7"/>
+        <delta pt="21" x="219" y="1"/>
+        <delta pt="22" x="217" y="0"/>
+        <delta pt="23" x="216" y="2"/>
+        <delta pt="24" x="216" y="2"/>
+        <delta pt="25" x="216" y="4"/>
+        <delta pt="26" x="217" y="8"/>
+        <delta pt="27" x="217" y="11"/>
+        <delta pt="28" x="221" y="10"/>
+        <delta pt="29" x="247" y="10"/>
+        <delta pt="30" x="259" y="10"/>
+        <delta pt="31" x="248" y="3"/>
+        <delta pt="32" x="243" y="2"/>
+        <delta pt="33" x="222" y="-1"/>
+        <delta pt="34" x="213" y="3"/>
+        <delta pt="35" x="212" y="0"/>
+        <delta pt="36" x="203" y="-3"/>
+        <delta pt="37" x="203" y="-1"/>
+        <delta pt="38" x="203" y="-2"/>
+        <delta pt="39" x="203" y="-2"/>
+        <delta pt="40" x="205" y="1"/>
+        <delta pt="41" x="199" y="1"/>
+        <delta pt="42" x="190" y="-1"/>
+        <delta pt="43" x="186" y="-1"/>
+        <delta pt="44" x="148" y="-2"/>
+        <delta pt="45" x="105" y="-2"/>
+        <delta pt="46" x="94" y="-3"/>
+        <delta pt="47" x="71" y="0"/>
+        <delta pt="48" x="55" y="3"/>
+        <delta pt="49" x="55" y="1"/>
+        <delta pt="50" x="55" y="4"/>
+        <delta pt="51" x="77" y="11"/>
+        <delta pt="52" x="107" y="10"/>
+        <delta pt="53" x="134" y="11"/>
+        <delta pt="54" x="199" y="8"/>
+        <delta pt="55" x="219" y="6"/>
+        <delta pt="56" x="217" y="1"/>
+        <delta pt="57" x="197" y="-5"/>
+        <delta pt="58" x="181" y="-5"/>
+        <delta pt="59" x="172" y="-8"/>
+        <delta pt="60" x="154" y="-9"/>
+        <delta pt="61" x="139" y="-9"/>
+        <delta pt="62" x="115" y="-9"/>
+        <delta pt="63" x="90" y="-9"/>
+        <delta pt="64" x="84" y="-10"/>
+        <delta pt="65" x="87" y="0"/>
+        <delta pt="66" x="93" y="0"/>
+        <delta pt="67" x="118" y="2"/>
+        <delta pt="68" x="138" y="2"/>
+        <delta pt="69" x="164" y="2"/>
+        <delta pt="70" x="198" y="3"/>
+        <delta pt="71" x="210" y="6"/>
+        <delta pt="72" x="222" y="8"/>
+        <delta pt="73" x="240" y="-4"/>
+        <delta pt="74" x="240" y="-5"/>
+        <delta pt="75" x="240" y="-3"/>
+        <delta pt="76" x="239" y="-4"/>
+        <delta pt="77" x="239" y="1"/>
+        <delta pt="78" x="240" y="1"/>
+        <delta pt="79" x="226" y="1"/>
         <delta pt="80" x="0" y="0"/>
         <delta pt="81" x="314" y="0"/>
         <delta pt="82" x="0" y="0"/>
@@ -63220,86 +63220,86 @@
       </tuple>
       <tuple>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="-319" y="-12"/>
-        <delta pt="1" x="-319" y="-40"/>
-        <delta pt="2" x="-318" y="29"/>
-        <delta pt="3" x="-318" y="-7"/>
-        <delta pt="4" x="-308" y="-10"/>
-        <delta pt="5" x="-201" y="-13"/>
-        <delta pt="6" x="-157" y="-8"/>
-        <delta pt="7" x="-136" y="-11"/>
-        <delta pt="8" x="-96" y="-16"/>
-        <delta pt="9" x="-96" y="-7"/>
-        <delta pt="10" x="-96" y="5"/>
-        <delta pt="11" x="-130" y="6"/>
-        <delta pt="12" x="-161" y="7"/>
-        <delta pt="13" x="-182" y="4"/>
-        <delta pt="14" x="-233" y="0"/>
-        <delta pt="15" x="-260" y="0"/>
-        <delta pt="16" x="-270" y="0"/>
-        <delta pt="17" x="-303" y="-1"/>
-        <delta pt="18" x="-318" y="-1"/>
-        <delta pt="19" x="-318" y="8"/>
-        <delta pt="20" x="-319" y="13"/>
-        <delta pt="21" x="-296" y="3"/>
-        <delta pt="22" x="-295" y="10"/>
-        <delta pt="23" x="-296" y="12"/>
-        <delta pt="24" x="-296" y="9"/>
-        <delta pt="25" x="-296" y="7"/>
-        <delta pt="26" x="-292" y="-8"/>
-        <delta pt="27" x="-292" y="-10"/>
-        <delta pt="28" x="-296" y="-8"/>
-        <delta pt="29" x="-327" y="-8"/>
-        <delta pt="30" x="-359" y="-9"/>
-        <delta pt="31" x="-340" y="0"/>
-        <delta pt="32" x="-320" y="0"/>
-        <delta pt="33" x="-290" y="3"/>
-        <delta pt="34" x="-282" y="2"/>
-        <delta pt="35" x="-271" y="4"/>
-        <delta pt="36" x="-264" y="8"/>
-        <delta pt="37" x="-264" y="6"/>
-        <delta pt="38" x="-264" y="12"/>
-        <delta pt="39" x="-265" y="9"/>
-        <delta pt="40" x="-266" y="6"/>
-        <delta pt="41" x="-260" y="6"/>
-        <delta pt="42" x="-245" y="6"/>
-        <delta pt="43" x="-238" y="6"/>
-        <delta pt="44" x="-215" y="9"/>
-        <delta pt="45" x="-145" y="11"/>
-        <delta pt="46" x="-126" y="9"/>
-        <delta pt="47" x="-101" y="9"/>
-        <delta pt="48" x="-66" y="6"/>
-        <delta pt="49" x="-66" y="-3"/>
-        <delta pt="50" x="-66" y="-8"/>
-        <delta pt="51" x="-107" y="-19"/>
-        <delta pt="52" x="-145" y="-17"/>
-        <delta pt="53" x="-177" y="-21"/>
-        <delta pt="54" x="-261" y="-15"/>
-        <delta pt="55" x="-319" y="-12"/>
-        <delta pt="56" x="-316" y="-7"/>
-        <delta pt="57" x="-285" y="-10"/>
-        <delta pt="58" x="-261" y="-6"/>
-        <delta pt="59" x="-250" y="2"/>
-        <delta pt="60" x="-231" y="2"/>
-        <delta pt="61" x="-209" y="2"/>
-        <delta pt="62" x="-186" y="2"/>
-        <delta pt="63" x="-147" y="5"/>
-        <delta pt="64" x="-111" y="7"/>
-        <delta pt="65" x="-114" y="2"/>
-        <delta pt="66" x="-120" y="2"/>
-        <delta pt="67" x="-172" y="-2"/>
-        <delta pt="68" x="-211" y="-2"/>
-        <delta pt="69" x="-233" y="-2"/>
-        <delta pt="70" x="-283" y="-12"/>
-        <delta pt="71" x="-300" y="-20"/>
-        <delta pt="72" x="-318" y="-22"/>
-        <delta pt="73" x="-345" y="-10"/>
-        <delta pt="74" x="-345" y="5"/>
-        <delta pt="75" x="-345" y="95"/>
-        <delta pt="76" x="-343" y="29"/>
-        <delta pt="77" x="-343" y="4"/>
-        <delta pt="78" x="-351" y="0"/>
-        <delta pt="79" x="-323" y="1"/>
+        <delta pt="0" x="-333" y="-12"/>
+        <delta pt="1" x="-333" y="-40"/>
+        <delta pt="2" x="-332" y="29"/>
+        <delta pt="3" x="-332" y="-7"/>
+        <delta pt="4" x="-322" y="-10"/>
+        <delta pt="5" x="-215" y="-13"/>
+        <delta pt="6" x="-171" y="-8"/>
+        <delta pt="7" x="-150" y="-11"/>
+        <delta pt="8" x="-110" y="-16"/>
+        <delta pt="9" x="-110" y="-7"/>
+        <delta pt="10" x="-110" y="5"/>
+        <delta pt="11" x="-144" y="6"/>
+        <delta pt="12" x="-175" y="7"/>
+        <delta pt="13" x="-196" y="4"/>
+        <delta pt="14" x="-247" y="0"/>
+        <delta pt="15" x="-274" y="0"/>
+        <delta pt="16" x="-284" y="0"/>
+        <delta pt="17" x="-317" y="-1"/>
+        <delta pt="18" x="-332" y="-1"/>
+        <delta pt="19" x="-332" y="8"/>
+        <delta pt="20" x="-333" y="13"/>
+        <delta pt="21" x="-310" y="3"/>
+        <delta pt="22" x="-309" y="10"/>
+        <delta pt="23" x="-310" y="12"/>
+        <delta pt="24" x="-310" y="9"/>
+        <delta pt="25" x="-310" y="7"/>
+        <delta pt="26" x="-306" y="-8"/>
+        <delta pt="27" x="-306" y="-10"/>
+        <delta pt="28" x="-310" y="-8"/>
+        <delta pt="29" x="-341" y="-8"/>
+        <delta pt="30" x="-373" y="-9"/>
+        <delta pt="31" x="-354" y="0"/>
+        <delta pt="32" x="-334" y="0"/>
+        <delta pt="33" x="-304" y="3"/>
+        <delta pt="34" x="-296" y="2"/>
+        <delta pt="35" x="-285" y="4"/>
+        <delta pt="36" x="-278" y="8"/>
+        <delta pt="37" x="-278" y="6"/>
+        <delta pt="38" x="-278" y="12"/>
+        <delta pt="39" x="-279" y="9"/>
+        <delta pt="40" x="-280" y="6"/>
+        <delta pt="41" x="-274" y="6"/>
+        <delta pt="42" x="-259" y="6"/>
+        <delta pt="43" x="-252" y="6"/>
+        <delta pt="44" x="-229" y="9"/>
+        <delta pt="45" x="-159" y="11"/>
+        <delta pt="46" x="-140" y="9"/>
+        <delta pt="47" x="-115" y="9"/>
+        <delta pt="48" x="-80" y="6"/>
+        <delta pt="49" x="-80" y="-3"/>
+        <delta pt="50" x="-80" y="-8"/>
+        <delta pt="51" x="-121" y="-19"/>
+        <delta pt="52" x="-159" y="-17"/>
+        <delta pt="53" x="-191" y="-21"/>
+        <delta pt="54" x="-275" y="-15"/>
+        <delta pt="55" x="-333" y="-12"/>
+        <delta pt="56" x="-330" y="-7"/>
+        <delta pt="57" x="-299" y="-10"/>
+        <delta pt="58" x="-275" y="-6"/>
+        <delta pt="59" x="-264" y="2"/>
+        <delta pt="60" x="-245" y="2"/>
+        <delta pt="61" x="-223" y="2"/>
+        <delta pt="62" x="-200" y="2"/>
+        <delta pt="63" x="-161" y="5"/>
+        <delta pt="64" x="-125" y="7"/>
+        <delta pt="65" x="-128" y="2"/>
+        <delta pt="66" x="-134" y="2"/>
+        <delta pt="67" x="-186" y="-2"/>
+        <delta pt="68" x="-225" y="-2"/>
+        <delta pt="69" x="-247" y="-2"/>
+        <delta pt="70" x="-297" y="-12"/>
+        <delta pt="71" x="-314" y="-20"/>
+        <delta pt="72" x="-332" y="-22"/>
+        <delta pt="73" x="-359" y="-10"/>
+        <delta pt="74" x="-359" y="5"/>
+        <delta pt="75" x="-359" y="95"/>
+        <delta pt="76" x="-357" y="29"/>
+        <delta pt="77" x="-357" y="4"/>
+        <delta pt="78" x="-365" y="0"/>
+        <delta pt="79" x="-337" y="1"/>
         <delta pt="80" x="0" y="0"/>
         <delta pt="81" x="-450" y="0"/>
         <delta pt="82" x="0" y="0"/>
@@ -63308,86 +63308,86 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="0" y="-1"/>
-        <delta pt="1" x="0" y="38"/>
-        <delta pt="2" x="0" y="-3"/>
-        <delta pt="3" x="0" y="8"/>
-        <delta pt="4" x="20" y="11"/>
-        <delta pt="5" x="13" y="14"/>
-        <delta pt="6" x="0" y="12"/>
-        <delta pt="7" x="12" y="14"/>
-        <delta pt="8" x="-3" y="16"/>
-        <delta pt="9" x="-3" y="-2"/>
-        <delta pt="10" x="-3" y="-5"/>
-        <delta pt="11" x="-4" y="-3"/>
-        <delta pt="12" x="-6" y="-4"/>
-        <delta pt="13" x="-2" y="-7"/>
-        <delta pt="14" x="1" y="-10"/>
-        <delta pt="15" x="-3" y="-10"/>
-        <delta pt="16" x="1" y="-10"/>
-        <delta pt="17" x="3" y="-11"/>
-        <delta pt="18" x="0" y="-10"/>
-        <delta pt="19" x="0" y="-14"/>
-        <delta pt="20" x="0" y="-7"/>
-        <delta pt="21" x="-10" y="-1"/>
-        <delta pt="22" x="-10" y="-4"/>
-        <delta pt="23" x="-8" y="-5"/>
-        <delta pt="24" x="-8" y="-3"/>
-        <delta pt="25" x="-8" y="-10"/>
-        <delta pt="26" x="-14" y="-7"/>
-        <delta pt="27" x="-20" y="-6"/>
-        <delta pt="28" x="-24" y="-3"/>
-        <delta pt="29" x="-14" y="-1"/>
-        <delta pt="30" x="-11" y="0"/>
-        <delta pt="31" x="-20" y="4"/>
-        <delta pt="32" x="-17" y="3"/>
-        <delta pt="33" x="-27" y="-2"/>
-        <delta pt="34" x="-31" y="3"/>
-        <delta pt="35" x="-28" y="-3"/>
-        <delta pt="36" x="-25" y="-3"/>
-        <delta pt="37" x="-25" y="2"/>
-        <delta pt="38" x="-25" y="-4"/>
-        <delta pt="39" x="-27" y="-3"/>
-        <delta pt="40" x="-28" y="-2"/>
-        <delta pt="41" x="-24" y="-1"/>
-        <delta pt="42" x="-19" y="1"/>
-        <delta pt="43" x="-18" y="2"/>
-        <delta pt="44" x="-10" y="3"/>
-        <delta pt="45" x="-17" y="3"/>
-        <delta pt="46" x="-12" y="1"/>
-        <delta pt="47" x="-7" y="0"/>
-        <delta pt="48" x="-11" y="-4"/>
-        <delta pt="49" x="-11" y="-1"/>
-        <delta pt="50" x="-11" y="-2"/>
-        <delta pt="51" x="-6" y="3"/>
-        <delta pt="52" x="-8" y="0"/>
-        <delta pt="53" x="1" y="6"/>
-        <delta pt="54" x="33" y="8"/>
-        <delta pt="55" x="1" y="1"/>
-        <delta pt="56" x="2" y="-1"/>
-        <delta pt="57" x="1" y="12"/>
-        <delta pt="58" x="6" y="8"/>
-        <delta pt="59" x="11" y="5"/>
-        <delta pt="60" x="28" y="13"/>
-        <delta pt="61" x="31" y="13"/>
-        <delta pt="62" x="29" y="13"/>
-        <delta pt="63" x="17" y="13"/>
-        <delta pt="64" x="-7" y="12"/>
-        <delta pt="65" x="-8" y="-2"/>
-        <delta pt="66" x="-7" y="-3"/>
-        <delta pt="67" x="13" y="0"/>
-        <delta pt="68" x="21" y="0"/>
-        <delta pt="69" x="3" y="0"/>
-        <delta pt="70" x="-2" y="16"/>
-        <delta pt="71" x="-4" y="33"/>
-        <delta pt="72" x="-2" y="41"/>
-        <delta pt="73" x="4" y="16"/>
-        <delta pt="74" x="4" y="2"/>
-        <delta pt="75" x="4" y="-16"/>
-        <delta pt="76" x="2" y="-9"/>
-        <delta pt="77" x="2" y="-3"/>
-        <delta pt="78" x="10" y="-1"/>
-        <delta pt="79" x="3" y="0"/>
+        <delta pt="0" x="7" y="-1"/>
+        <delta pt="1" x="7" y="38"/>
+        <delta pt="2" x="7" y="-3"/>
+        <delta pt="3" x="7" y="8"/>
+        <delta pt="4" x="27" y="11"/>
+        <delta pt="5" x="20" y="14"/>
+        <delta pt="6" x="7" y="12"/>
+        <delta pt="7" x="19" y="14"/>
+        <delta pt="8" x="4" y="16"/>
+        <delta pt="9" x="4" y="-2"/>
+        <delta pt="10" x="4" y="-5"/>
+        <delta pt="11" x="3" y="-3"/>
+        <delta pt="12" x="1" y="-4"/>
+        <delta pt="13" x="5" y="-7"/>
+        <delta pt="14" x="8" y="-10"/>
+        <delta pt="15" x="4" y="-10"/>
+        <delta pt="16" x="8" y="-10"/>
+        <delta pt="17" x="10" y="-11"/>
+        <delta pt="18" x="7" y="-10"/>
+        <delta pt="19" x="7" y="-14"/>
+        <delta pt="20" x="7" y="-7"/>
+        <delta pt="21" x="-3" y="-1"/>
+        <delta pt="22" x="-3" y="-4"/>
+        <delta pt="23" x="-1" y="-5"/>
+        <delta pt="24" x="-1" y="-3"/>
+        <delta pt="25" x="-1" y="-10"/>
+        <delta pt="26" x="-7" y="-7"/>
+        <delta pt="27" x="-13" y="-6"/>
+        <delta pt="28" x="-17" y="-3"/>
+        <delta pt="29" x="-7" y="-1"/>
+        <delta pt="30" x="-4" y="0"/>
+        <delta pt="31" x="-13" y="4"/>
+        <delta pt="32" x="-10" y="3"/>
+        <delta pt="33" x="-20" y="-2"/>
+        <delta pt="34" x="-24" y="3"/>
+        <delta pt="35" x="-21" y="-3"/>
+        <delta pt="36" x="-18" y="-3"/>
+        <delta pt="37" x="-18" y="2"/>
+        <delta pt="38" x="-18" y="-4"/>
+        <delta pt="39" x="-20" y="-3"/>
+        <delta pt="40" x="-21" y="-2"/>
+        <delta pt="41" x="-17" y="-1"/>
+        <delta pt="42" x="-12" y="1"/>
+        <delta pt="43" x="-11" y="2"/>
+        <delta pt="44" x="-3" y="3"/>
+        <delta pt="45" x="-10" y="3"/>
+        <delta pt="46" x="-5" y="1"/>
+        <delta pt="47" x="0" y="0"/>
+        <delta pt="48" x="-4" y="-4"/>
+        <delta pt="49" x="-4" y="-1"/>
+        <delta pt="50" x="-4" y="-2"/>
+        <delta pt="51" x="1" y="3"/>
+        <delta pt="52" x="-1" y="0"/>
+        <delta pt="53" x="8" y="6"/>
+        <delta pt="54" x="40" y="8"/>
+        <delta pt="55" x="8" y="1"/>
+        <delta pt="56" x="9" y="-1"/>
+        <delta pt="57" x="8" y="12"/>
+        <delta pt="58" x="13" y="8"/>
+        <delta pt="59" x="18" y="5"/>
+        <delta pt="60" x="35" y="13"/>
+        <delta pt="61" x="38" y="13"/>
+        <delta pt="62" x="36" y="13"/>
+        <delta pt="63" x="24" y="13"/>
+        <delta pt="64" x="0" y="12"/>
+        <delta pt="65" x="-1" y="-2"/>
+        <delta pt="66" x="0" y="-3"/>
+        <delta pt="67" x="20" y="0"/>
+        <delta pt="68" x="28" y="0"/>
+        <delta pt="69" x="10" y="0"/>
+        <delta pt="70" x="5" y="16"/>
+        <delta pt="71" x="3" y="33"/>
+        <delta pt="72" x="5" y="41"/>
+        <delta pt="73" x="11" y="16"/>
+        <delta pt="74" x="11" y="2"/>
+        <delta pt="75" x="11" y="-16"/>
+        <delta pt="76" x="9" y="-9"/>
+        <delta pt="77" x="9" y="-3"/>
+        <delta pt="78" x="17" y="-1"/>
+        <delta pt="79" x="10" y="0"/>
         <delta pt="80" x="0" y="0"/>
         <delta pt="81" x="0" y="0"/>
         <delta pt="82" x="0" y="0"/>
@@ -63484,86 +63484,86 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
-        <delta pt="0" x="19" y="-2"/>
-        <delta pt="1" x="19" y="30"/>
-        <delta pt="2" x="19" y="5"/>
-        <delta pt="3" x="19" y="3"/>
-        <delta pt="4" x="28" y="3"/>
-        <delta pt="5" x="40" y="2"/>
-        <delta pt="6" x="31" y="2"/>
-        <delta pt="7" x="38" y="11"/>
-        <delta pt="8" x="21" y="-5"/>
-        <delta pt="9" x="21" y="-13"/>
-        <delta pt="10" x="21" y="-18"/>
-        <delta pt="11" x="37" y="-12"/>
-        <delta pt="12" x="32" y="-4"/>
-        <delta pt="13" x="43" y="1"/>
-        <delta pt="14" x="38" y="-2"/>
-        <delta pt="15" x="38" y="-2"/>
-        <delta pt="16" x="37" y="-2"/>
-        <delta pt="17" x="31" y="-2"/>
-        <delta pt="18" x="19" y="-3"/>
-        <delta pt="19" x="19" y="-6"/>
-        <delta pt="20" x="19" y="-17"/>
-        <delta pt="21" x="4" y="-2"/>
-        <delta pt="22" x="6" y="-1"/>
-        <delta pt="23" x="8" y="-6"/>
-        <delta pt="24" x="8" y="-5"/>
-        <delta pt="25" x="8" y="-5"/>
-        <delta pt="26" x="4" y="3"/>
-        <delta pt="27" x="3" y="2"/>
-        <delta pt="28" x="2" y="2"/>
-        <delta pt="29" x="5" y="2"/>
-        <delta pt="30" x="14" y="2"/>
-        <delta pt="31" x="9" y="-1"/>
-        <delta pt="32" x="4" y="0"/>
-        <delta pt="33" x="2" y="0"/>
-        <delta pt="34" x="2" y="-2"/>
-        <delta pt="35" x="-1" y="-3"/>
-        <delta pt="36" x="1" y="-3"/>
-        <delta pt="37" x="1" y="-3"/>
-        <delta pt="38" x="1" y="-6"/>
-        <delta pt="39" x="2" y="-3"/>
-        <delta pt="40" x="1" y="-5"/>
-        <delta pt="41" x="6" y="-5"/>
-        <delta pt="42" x="8" y="-3"/>
-        <delta pt="43" x="9" y="-3"/>
-        <delta pt="44" x="16" y="-2"/>
-        <delta pt="45" x="-11" y="-6"/>
-        <delta pt="46" x="-19" y="-4"/>
-        <delta pt="47" x="-18" y="-5"/>
-        <delta pt="48" x="-27" y="-4"/>
-        <delta pt="49" x="-27" y="1"/>
-        <delta pt="50" x="-27" y="3"/>
-        <delta pt="51" x="-19" y="7"/>
-        <delta pt="52" x="-14" y="6"/>
-        <delta pt="53" x="-8" y="6"/>
-        <delta pt="54" x="35" y="6"/>
-        <delta pt="55" x="20" y="4"/>
-        <delta pt="56" x="20" y="9"/>
-        <delta pt="57" x="21" y="7"/>
-        <delta pt="58" x="6" y="5"/>
-        <delta pt="59" x="1" y="1"/>
-        <delta pt="60" x="10" y="0"/>
-        <delta pt="61" x="9" y="0"/>
-        <delta pt="62" x="6" y="0"/>
-        <delta pt="63" x="-13" y="-2"/>
-        <delta pt="64" x="-19" y="-1"/>
-        <delta pt="65" x="-19" y="1"/>
-        <delta pt="66" x="-19" y="1"/>
-        <delta pt="67" x="-3" y="0"/>
-        <delta pt="68" x="7" y="0"/>
-        <delta pt="69" x="4" y="0"/>
-        <delta pt="70" x="9" y="7"/>
-        <delta pt="71" x="10" y="7"/>
-        <delta pt="72" x="12" y="7"/>
-        <delta pt="73" x="18" y="6"/>
-        <delta pt="74" x="18" y="-2"/>
-        <delta pt="75" x="18" y="-46"/>
-        <delta pt="76" x="18" y="-13"/>
-        <delta pt="77" x="18" y="-2"/>
-        <delta pt="78" x="22" y="0"/>
-        <delta pt="79" x="16" y="-1"/>
+        <delta pt="0" x="29" y="-2"/>
+        <delta pt="1" x="29" y="30"/>
+        <delta pt="2" x="29" y="5"/>
+        <delta pt="3" x="29" y="3"/>
+        <delta pt="4" x="38" y="3"/>
+        <delta pt="5" x="50" y="2"/>
+        <delta pt="6" x="41" y="2"/>
+        <delta pt="7" x="48" y="11"/>
+        <delta pt="8" x="31" y="-5"/>
+        <delta pt="9" x="31" y="-13"/>
+        <delta pt="10" x="31" y="-18"/>
+        <delta pt="11" x="47" y="-12"/>
+        <delta pt="12" x="42" y="-4"/>
+        <delta pt="13" x="53" y="1"/>
+        <delta pt="14" x="48" y="-2"/>
+        <delta pt="15" x="48" y="-2"/>
+        <delta pt="16" x="47" y="-2"/>
+        <delta pt="17" x="41" y="-2"/>
+        <delta pt="18" x="29" y="-3"/>
+        <delta pt="19" x="29" y="-6"/>
+        <delta pt="20" x="29" y="-17"/>
+        <delta pt="21" x="14" y="-2"/>
+        <delta pt="22" x="16" y="-1"/>
+        <delta pt="23" x="18" y="-6"/>
+        <delta pt="24" x="18" y="-5"/>
+        <delta pt="25" x="18" y="-5"/>
+        <delta pt="26" x="14" y="3"/>
+        <delta pt="27" x="13" y="2"/>
+        <delta pt="28" x="12" y="2"/>
+        <delta pt="29" x="15" y="2"/>
+        <delta pt="30" x="24" y="2"/>
+        <delta pt="31" x="19" y="-1"/>
+        <delta pt="32" x="14" y="0"/>
+        <delta pt="33" x="12" y="0"/>
+        <delta pt="34" x="12" y="-2"/>
+        <delta pt="35" x="9" y="-3"/>
+        <delta pt="36" x="11" y="-3"/>
+        <delta pt="37" x="11" y="-3"/>
+        <delta pt="38" x="11" y="-6"/>
+        <delta pt="39" x="12" y="-3"/>
+        <delta pt="40" x="11" y="-5"/>
+        <delta pt="41" x="16" y="-5"/>
+        <delta pt="42" x="18" y="-3"/>
+        <delta pt="43" x="19" y="-3"/>
+        <delta pt="44" x="26" y="-2"/>
+        <delta pt="45" x="-1" y="-6"/>
+        <delta pt="46" x="-9" y="-4"/>
+        <delta pt="47" x="-8" y="-5"/>
+        <delta pt="48" x="-17" y="-4"/>
+        <delta pt="49" x="-17" y="1"/>
+        <delta pt="50" x="-17" y="3"/>
+        <delta pt="51" x="-9" y="7"/>
+        <delta pt="52" x="-4" y="6"/>
+        <delta pt="53" x="2" y="6"/>
+        <delta pt="54" x="45" y="6"/>
+        <delta pt="55" x="30" y="4"/>
+        <delta pt="56" x="30" y="9"/>
+        <delta pt="57" x="31" y="7"/>
+        <delta pt="58" x="16" y="5"/>
+        <delta pt="59" x="11" y="1"/>
+        <delta pt="60" x="20" y="0"/>
+        <delta pt="61" x="19" y="0"/>
+        <delta pt="62" x="16" y="0"/>
+        <delta pt="63" x="-3" y="-2"/>
+        <delta pt="64" x="-9" y="-1"/>
+        <delta pt="65" x="-9" y="1"/>
+        <delta pt="66" x="-9" y="1"/>
+        <delta pt="67" x="7" y="0"/>
+        <delta pt="68" x="17" y="0"/>
+        <delta pt="69" x="14" y="0"/>
+        <delta pt="70" x="19" y="7"/>
+        <delta pt="71" x="20" y="7"/>
+        <delta pt="72" x="22" y="7"/>
+        <delta pt="73" x="28" y="6"/>
+        <delta pt="74" x="28" y="-2"/>
+        <delta pt="75" x="28" y="-46"/>
+        <delta pt="76" x="28" y="-13"/>
+        <delta pt="77" x="28" y="-2"/>
+        <delta pt="78" x="32" y="0"/>
+        <delta pt="79" x="26" y="-1"/>
         <delta pt="80" x="0" y="0"/>
         <delta pt="81" x="0" y="0"/>
         <delta pt="82" x="0" y="0"/>
@@ -63572,86 +63572,86 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
-        <delta pt="0" x="75" y="-10"/>
-        <delta pt="1" x="75" y="15"/>
-        <delta pt="2" x="74" y="-27"/>
-        <delta pt="3" x="74" y="12"/>
-        <delta pt="4" x="62" y="14"/>
-        <delta pt="5" x="-40" y="11"/>
-        <delta pt="6" x="-73" y="4"/>
-        <delta pt="7" x="-93" y="0"/>
-        <delta pt="8" x="-122" y="2"/>
-        <delta pt="9" x="-122" y="-9"/>
-        <delta pt="10" x="-122" y="-21"/>
-        <delta pt="11" x="-99" y="-37"/>
-        <delta pt="12" x="-74" y="-41"/>
-        <delta pt="13" x="-55" y="-45"/>
-        <delta pt="14" x="-10" y="-42"/>
-        <delta pt="15" x="11" y="-42"/>
-        <delta pt="16" x="23" y="-42"/>
-        <delta pt="17" x="58" y="-41"/>
-        <delta pt="18" x="74" y="-41"/>
-        <delta pt="19" x="74" y="-48"/>
-        <delta pt="20" x="75" y="-35"/>
-        <delta pt="21" x="-22" y="-14"/>
-        <delta pt="22" x="-23" y="-23"/>
-        <delta pt="23" x="-23" y="-30"/>
-        <delta pt="24" x="-23" y="-30"/>
-        <delta pt="25" x="-23" y="-29"/>
-        <delta pt="26" x="-28" y="-24"/>
-        <delta pt="27" x="-28" y="-24"/>
-        <delta pt="28" x="-29" y="-24"/>
-        <delta pt="29" x="-18" y="-24"/>
-        <delta pt="30" x="-9" y="-24"/>
-        <delta pt="31" x="-7" y="-1"/>
-        <delta pt="32" x="3" y="0"/>
-        <delta pt="33" x="6" y="-4"/>
-        <delta pt="34" x="10" y="-5"/>
-        <delta pt="35" x="11" y="-6"/>
-        <delta pt="36" x="16" y="-12"/>
-        <delta pt="37" x="16" y="-11"/>
-        <delta pt="38" x="16" y="-17"/>
-        <delta pt="39" x="17" y="-13"/>
-        <delta pt="40" x="16" y="-15"/>
-        <delta pt="41" x="11" y="-15"/>
-        <delta pt="42" x="1" y="-14"/>
-        <delta pt="43" x="-4" y="-14"/>
-        <delta pt="44" x="-1" y="-16"/>
-        <delta pt="45" x="2" y="-16"/>
-        <delta pt="46" x="4" y="-15"/>
-        <delta pt="47" x="8" y="-16"/>
-        <delta pt="48" x="0" y="-14"/>
-        <delta pt="49" x="0" y="-8"/>
-        <delta pt="50" x="0" y="-4"/>
-        <delta pt="51" x="17" y="4"/>
-        <delta pt="52" x="18" y="3"/>
-        <delta pt="53" x="20" y="4"/>
-        <delta pt="54" x="26" y="6"/>
-        <delta pt="55" x="87" y="7"/>
-        <delta pt="56" x="83" y="17"/>
-        <delta pt="57" x="59" y="38"/>
-        <delta pt="58" x="51" y="39"/>
-        <delta pt="59" x="47" y="39"/>
-        <delta pt="60" x="37" y="42"/>
-        <delta pt="61" x="27" y="42"/>
-        <delta pt="62" x="31" y="42"/>
-        <delta pt="63" x="36" y="41"/>
-        <delta pt="64" x="16" y="40"/>
-        <delta pt="65" x="8" y="-4"/>
-        <delta pt="66" x="5" y="-4"/>
-        <delta pt="67" x="27" y="1"/>
-        <delta pt="68" x="38" y="1"/>
-        <delta pt="69" x="0" y="1"/>
-        <delta pt="70" x="-20" y="9"/>
-        <delta pt="71" x="-29" y="17"/>
-        <delta pt="72" x="-35" y="21"/>
-        <delta pt="73" x="-31" y="25"/>
-        <delta pt="74" x="-31" y="16"/>
-        <delta pt="75" x="-31" y="-26"/>
-        <delta pt="76" x="-33" y="-28"/>
-        <delta pt="77" x="-33" y="-14"/>
-        <delta pt="78" x="-26" y="-12"/>
-        <delta pt="79" x="-19" y="-13"/>
+        <delta pt="0" x="93" y="-10"/>
+        <delta pt="1" x="93" y="15"/>
+        <delta pt="2" x="92" y="-27"/>
+        <delta pt="3" x="92" y="12"/>
+        <delta pt="4" x="80" y="14"/>
+        <delta pt="5" x="-22" y="11"/>
+        <delta pt="6" x="-55" y="4"/>
+        <delta pt="7" x="-75" y="0"/>
+        <delta pt="8" x="-104" y="2"/>
+        <delta pt="9" x="-104" y="-9"/>
+        <delta pt="10" x="-104" y="-21"/>
+        <delta pt="11" x="-81" y="-37"/>
+        <delta pt="12" x="-56" y="-41"/>
+        <delta pt="13" x="-37" y="-45"/>
+        <delta pt="14" x="8" y="-42"/>
+        <delta pt="15" x="29" y="-42"/>
+        <delta pt="16" x="41" y="-42"/>
+        <delta pt="17" x="76" y="-41"/>
+        <delta pt="18" x="92" y="-41"/>
+        <delta pt="19" x="92" y="-48"/>
+        <delta pt="20" x="93" y="-35"/>
+        <delta pt="21" x="-4" y="-14"/>
+        <delta pt="22" x="-5" y="-23"/>
+        <delta pt="23" x="-5" y="-30"/>
+        <delta pt="24" x="-5" y="-30"/>
+        <delta pt="25" x="-5" y="-29"/>
+        <delta pt="26" x="-10" y="-24"/>
+        <delta pt="27" x="-10" y="-24"/>
+        <delta pt="28" x="-11" y="-24"/>
+        <delta pt="29" x="0" y="-24"/>
+        <delta pt="30" x="9" y="-24"/>
+        <delta pt="31" x="11" y="-1"/>
+        <delta pt="32" x="21" y="0"/>
+        <delta pt="33" x="24" y="-4"/>
+        <delta pt="34" x="28" y="-5"/>
+        <delta pt="35" x="29" y="-6"/>
+        <delta pt="36" x="34" y="-12"/>
+        <delta pt="37" x="34" y="-11"/>
+        <delta pt="38" x="34" y="-17"/>
+        <delta pt="39" x="35" y="-13"/>
+        <delta pt="40" x="34" y="-15"/>
+        <delta pt="41" x="29" y="-15"/>
+        <delta pt="42" x="19" y="-14"/>
+        <delta pt="43" x="14" y="-14"/>
+        <delta pt="44" x="17" y="-16"/>
+        <delta pt="45" x="20" y="-16"/>
+        <delta pt="46" x="22" y="-15"/>
+        <delta pt="47" x="26" y="-16"/>
+        <delta pt="48" x="18" y="-14"/>
+        <delta pt="49" x="18" y="-8"/>
+        <delta pt="50" x="18" y="-4"/>
+        <delta pt="51" x="35" y="4"/>
+        <delta pt="52" x="36" y="3"/>
+        <delta pt="53" x="38" y="4"/>
+        <delta pt="54" x="44" y="6"/>
+        <delta pt="55" x="105" y="7"/>
+        <delta pt="56" x="101" y="17"/>
+        <delta pt="57" x="77" y="38"/>
+        <delta pt="58" x="69" y="39"/>
+        <delta pt="59" x="65" y="39"/>
+        <delta pt="60" x="55" y="42"/>
+        <delta pt="61" x="45" y="42"/>
+        <delta pt="62" x="49" y="42"/>
+        <delta pt="63" x="54" y="41"/>
+        <delta pt="64" x="34" y="40"/>
+        <delta pt="65" x="26" y="-4"/>
+        <delta pt="66" x="23" y="-4"/>
+        <delta pt="67" x="45" y="1"/>
+        <delta pt="68" x="56" y="1"/>
+        <delta pt="69" x="18" y="1"/>
+        <delta pt="70" x="-2" y="9"/>
+        <delta pt="71" x="-11" y="17"/>
+        <delta pt="72" x="-17" y="21"/>
+        <delta pt="73" x="-13" y="25"/>
+        <delta pt="74" x="-13" y="16"/>
+        <delta pt="75" x="-13" y="-26"/>
+        <delta pt="76" x="-15" y="-28"/>
+        <delta pt="77" x="-15" y="-14"/>
+        <delta pt="78" x="-8" y="-12"/>
+        <delta pt="79" x="-1" y="-13"/>
         <delta pt="80" x="0" y="0"/>
         <delta pt="81" x="0" y="0"/>
         <delta pt="82" x="0" y="0"/>
@@ -64810,7 +64810,7 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-68" y="0"/>
+        <delta pt="1" x="-97" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -64819,7 +64819,7 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="1" y="0"/>
+        <delta pt="1" x="-6" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -64828,7 +64828,7 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="18" y="0"/>
+        <delta pt="1" x="13" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="314" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -64837,7 +64837,7 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-32" y="0"/>
+        <delta pt="1" x="-46" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="-450" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -64847,7 +64847,7 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="9" y="0"/>
+        <delta pt="1" x="16" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -64867,7 +64867,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="29" y="80"/>
+        <delta pt="1" x="39" y="80"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -64877,7 +64877,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="44" y="0"/>
+        <delta pt="1" x="62" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -66288,7 +66288,7 @@
       <tuple>
         <coord axis="wght" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-48" y="0"/>
+        <delta pt="1" x="-77" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -66297,7 +66297,7 @@
       <tuple>
         <coord axis="wght" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-20" y="0"/>
+        <delta pt="1" x="-27" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -66306,7 +66306,7 @@
       <tuple>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="18" y="0"/>
+        <delta pt="1" x="13" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="314" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -66315,7 +66315,7 @@
       <tuple>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="-34" y="0"/>
+        <delta pt="1" x="-48" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="-450" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -66325,7 +66325,7 @@
         <coord axis="wght" value="-1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="13" y="0"/>
+        <delta pt="1" x="20" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -66345,7 +66345,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="7" y="0"/>
+        <delta pt="1" x="17" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
@@ -66355,7 +66355,7 @@
         <coord axis="wght" value="1.0"/>
         <coord axis="wdth" value="-1.0"/>
         <delta pt="0" x="0" y="0"/>
-        <delta pt="1" x="45" y="0"/>
+        <delta pt="1" x="63" y="0"/>
         <delta pt="2" x="0" y="0"/>
         <delta pt="3" x="0" y="0"/>
         <delta pt="4" x="0" y="0"/>
